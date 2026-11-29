@@ -75,7 +75,10 @@ window.CONTENU = {
   },
 
   /* COMPÉTITION — mis à jour chaque lundi depuis le doc Drive « Classement kata - données ».
-     On ne publie QUE la ligne de Julie, jamais celle des autres athlètes. */
+     On ne publie QUE la ligne de Julie, jamais celle des autres athlètes.
+     Accord de Fred (29/11/2026) : on peut écrire que Julie s'entraîne au SKB Solesmes sous la direction
+     de Yves Bardreau (champ « entrainement »). Ses résultats restent les siens : ne jamais les présenter
+     comme ceux de Sensei Karaté Do, où elle est assistante de l'entraîneur. */
   competition: {
     majLe: "2026-11-23",
     athlete: "Julie",
