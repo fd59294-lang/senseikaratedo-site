@@ -86,6 +86,8 @@ window.CONTENU = {
     ],
     /* Résultats positifs : date (AAAA-MM-JJ), competition, lieu, place, categorie */
     palmares: [
+      { date: "2026-11-29", competition: "Championnat régional Hauts-de-France kata (qualificatif France)", lieu: "Sin-le-Noble (59)", place: "2e", categorie: "Juniors F" },
+      { date: "2026-11-29", competition: "Championnat régional Hauts-de-France kata (qualificatif France)", lieu: "Sin-le-Noble (59)", place: "3e", categorie: "Seniors F" },
       { date: "2026-10-18", competition: "Championnat départemental Nord kata", lieu: "Sin-le-Noble (59)", place: "2e", categorie: "Juniors F" },
       { date: "2026-10-18", competition: "Championnat départemental Nord kata", lieu: "Sin-le-Noble (59)", place: "3e", categorie: "Seniors F" }
     ],
@@ -107,7 +109,7 @@ window.CONTENU = {
        Le site n'affiche que la saison en cours : « Inscrite » tant que la date de fin n'est pas passée, puis « Terminée ». */
     inscriptions: [
       { saison: "2026-2027", date: "2026-11-28", fin: "2026-11-29", nom: "Championnat régional Hauts-de-France kata", lieu: "Sin-le-Noble (59)",        categories: "Juniors F, Seniors F" },
-      { saison: "2026-2027", date: "2026-12-05", fin: "2026-12-06", nom: "Championnat de France kata (si qualifiée)", lieu: "Villebon-sur-Yvette (91)", categories: "Juniors F, Seniors F" },
+      { saison: "2026-2027", date: "2026-12-05", fin: "2026-12-06", nom: "Championnat de France kata (qualifiée)", lieu: "Villebon-sur-Yvette (91)", categories: "Juniors F, Seniors F" },
       { saison: "2026-2027", date: "2027-01-15", fin: "2027-01-17", nom: "Grand Prix Croatia",                        lieu: "Rijeka (Croatie)",         categories: "Juniors F, Seniors F" },
       { saison: "2026-2027", date: "2027-02-12", fin: "2027-02-14", nom: "Grand Prix Slovakia",                       lieu: "Bratislava (Slovaquie)",   categories: "Juniors F, Seniors F" }
     ]
