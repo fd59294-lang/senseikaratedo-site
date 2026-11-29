@@ -79,6 +79,7 @@ window.CONTENU = {
   competition: {
     majLe: "2026-11-23",
     athlete: "Julie",
+    entrainement: "au SKB Solesmes, sous la direction de Yves Bardreau",
     discipline: "Kata",
     classements: [
       { rang: "27e", libelle: "française", detail: "Juniors filles, top français" },
