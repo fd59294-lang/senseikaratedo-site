@@ -80,13 +80,13 @@ window.CONTENU = {
      de Yves Bardreau (champ « entrainement »). Ses résultats restent les siens : ne jamais les présenter
      comme ceux de Sensei Karaté Do, où elle est assistante de l'entraîneur. */
   competition: {
-    majLe: "2026-11-23",
+    majLe: "2026-11-30",
     athlete: "Julie",
     entrainement: "au SKB Solesmes, sous la direction de Yves Bardreau",
     discipline: "Kata",
     classements: [
-      { rang: "27e", libelle: "française", detail: "Juniors filles, top français" },
-      { rang: "328e", libelle: "mondiale", detail: "Juniors filles, classement WKF" }
+      { rang: "39e", libelle: "française", detail: "Juniors filles, top français" },
+      { rang: "327e", libelle: "mondiale", detail: "Juniors filles, classement WKF" }
     ],
     /* Résultats positifs : date (AAAA-MM-JJ), competition, lieu, place, categorie */
     palmares: [
@@ -100,13 +100,13 @@ window.CONTENU = {
        type : "qualif" = parcours obligatoire vers le Championnat de France (départemental, régional, France),
               "france" = autre compétition française, "inter" = compétition internationale. */
     calendrier: [
-      { date: "2026-11-28", fin: "2026-11-29", nom: "Championnat régional Hauts-de-France", lieu: "Sin-le-Noble (59) · juniors et seniors le dimanche 29",             niveau: "Régional", etoiles: 2, type: "qualif" },
       { date: "2026-12-05", fin: "2026-12-06", nom: "Championnat de France kata",           lieu: "Villebon-sur-Yvette (91)",      niveau: "National, sur sélection", etoiles: 3, type: "qualif" },
       { date: "2026-12-09", fin: "",           nom: "Venice Cup",                           lieu: "Venise (Italie)",               niveau: "Open international", etoiles: 3, type: "inter" },
       { date: "2026-12-10", fin: "",           nom: "Karate 1 Youth League",                lieu: "Venise (Italie)",               niveau: "WKF", etoiles: 4, type: "inter" },
       { date: "2027-01-15", fin: "2027-01-17", nom: "Grand Prix Croatia",                   lieu: "Rijeka (Croatie)",              niveau: "Open international", etoiles: 3, type: "inter" },
       { date: "2027-02-05", fin: "",           nom: "Championnats d'Europe cadets, juniors, U21", lieu: "Erevan (Arménie)",        niveau: "EKF", etoiles: 5, type: "inter" },
       { date: "2027-02-12", fin: "2027-02-14", nom: "Grand Prix Slovakia",                  lieu: "Bratislava (Slovaquie)",        niveau: "Open international", etoiles: 4, type: "inter" },
+      { date: "2027-03-24", fin: "",           nom: "Championnats d'Europe seniors",       lieu: "Marseille (France)",            niveau: "EKF", etoiles: 5, type: "inter" },
       { date: "2027-04-10", fin: "2027-04-11", nom: "Coupe de France kata",                 lieu: "Villebon-sur-Yvette (91)",      niveau: "National, sur sélection", etoiles: 2, type: "france" }
     ],
     /* Inscriptions de Julie pour la saison (1er septembre → 31 août), ordre chronologique.
@@ -123,33 +123,6 @@ window.CONTENU = {
      debut = lundi de la semaine 1 (AAAA-MM-JJ). Le site affiche la semaine en cours tout seul.
      Pour passer à la ceinture suivante : remplacer ce bloc. */
   ceintureDuMois: {
-    ceinture: "Blanche",
-    couleur: "#FFFFFF",
-    debut: "2026-11-02",
-    intro: "La plus belle, car on découvre le karaté avec ses rêves et ses envies. On découvre le respect, le salut, les partenaires, le premier déplacement et le premier coup de poing.",
-    semaines: [
-      { titre: "Le salut", texte: "Tout commence et tout finit par le salut : en entrant au dojo, au début et à la fin du cours, devant chaque partenaire.",
-        points: ["Debout (ritsu-rei) : talons joints, mains le long des cuisses, on s'incline sans quitter l'autre des yeux.",
-                 "À genoux (za-rei) : depuis seiza, les mains se posent devant soi, on s'incline, dos droit.",
-                 "On salue avec sérieux, jamais à la va-vite."] },
-      { titre: "Le partenaire", texte: "Sans partenaire, pas de progrès. On travaille avec lui, pas contre lui.",
-        points: ["On salue avant et après chaque exercice.",
-                 "On contrôle ses techniques : on ne cherche pas à faire mal.",
-                 "On aide celui qui débute, comme on a été aidé."] },
-      { titre: "Le premier déplacement", texte: "On apprend à avancer en zenkutsu-dachi, la position avant.",
-        points: ["Genou avant au-dessus du pied, jambe arrière tendue.",
-                 "Les hanches restent à la même hauteur pendant le déplacement.",
-                 "Le pied qui avance passe près du pied d'appui avant de se reposer."] },
-      { titre: "Le premier coup de poing", texte: "Choku-zuki, le coup de poing direct, sur place, en heiko-dachi.",
-        points: ["Poing bien fermé : les doigts repliés, le pouce par-dessus.",
-                 "L'autre main revient à la hanche (hikite) en même temps.",
-                 "Le poing tourne à la toute fin, épaules basses, on expire."] }
-    ]
-  },
-
-  /* CEINTURE SUIVANTE — préparée à l'avance, pas encore affichée par le site.
-     Le lundi de "debut", ce bloc remplace ceintureDuMois (puis on le retire). */
-  ceintureSuivante: {
     ceinture: "Jaune",
     couleur: "#F2C200",
     debut: "2026-11-30",
@@ -212,6 +185,7 @@ window.CONTENU = {
   /* Techniques de base : groupe = Positions / Coups de poing / Blocages / Coups de pied */
   kihon: [
     { groupe: "Positions", jp: "Heiko-dachi",    sens: "Position naturelle, pieds parallèles écartés largeur d'épaules." },
+    { groupe: "Positions", jp: "Hachiji-dachi",  sens: "Position naturelle, pieds écartés largeur d'épaules, pointes légèrement ouvertes : c'est la position de yoi." },
     { groupe: "Positions", jp: "Zenkutsu-dachi", sens: "Position avant : genou avant fléchi, jambe arrière tendue." },
     { groupe: "Positions", jp: "Kokutsu-dachi",  sens: "Position arrière : le poids surtout sur la jambe arrière." },
     { groupe: "Positions", jp: "Kiba-dachi",     sens: "Position du cavalier : pieds parallèles, genoux poussés vers l'extérieur." },
