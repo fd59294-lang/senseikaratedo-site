@@ -80,13 +80,13 @@ window.CONTENU = {
      de Yves Bardreau (champ « entrainement »). Ses résultats restent les siens : ne jamais les présenter
      comme ceux de Sensei Karaté Do, où elle est assistante de l'entraîneur. */
   competition: {
-    majLe: "2026-11-30",
+    majLe: "2026-12-07",
     athlete: "Julie",
     entrainement: "au SKB Solesmes, sous la direction de Yves Bardreau",
     discipline: "Kata",
     classements: [
-      { rang: "39e", libelle: "française", detail: "Juniors filles, top français" },
-      { rang: "327e", libelle: "mondiale", detail: "Juniors filles, classement WKF" }
+      { rang: "13e", libelle: "française", detail: "Juniors filles, top français" },
+      { rang: "321e", libelle: "mondiale", detail: "Juniors filles, classement WKF" }
     ],
     /* Résultats positifs : date (AAAA-MM-JJ), competition, lieu, place, categorie */
     palmares: [
@@ -100,10 +100,10 @@ window.CONTENU = {
        type : "qualif" = parcours obligatoire vers le Championnat de France (départemental, régional, France),
               "france" = autre compétition française, "inter" = compétition internationale. */
     calendrier: [
-      { date: "2026-12-05", fin: "2026-12-06", nom: "Championnat de France kata",           lieu: "Villebon-sur-Yvette (91)",      niveau: "National, sur sélection", etoiles: 3, type: "qualif" },
       { date: "2026-12-09", fin: "",           nom: "Venice Cup",                           lieu: "Venise (Italie)",               niveau: "Open international", etoiles: 3, type: "inter" },
       { date: "2026-12-10", fin: "",           nom: "Karate 1 Youth League",                lieu: "Venise (Italie)",               niveau: "WKF", etoiles: 4, type: "inter" },
       { date: "2027-01-15", fin: "2027-01-17", nom: "Grand Prix Croatia",                   lieu: "Rijeka (Croatie)",              niveau: "Open international", etoiles: 3, type: "inter" },
+      { date: "2027-01-16", fin: "",           nom: "Coupe Milon",                          lieu: "Luxembourg",                    niveau: "Open international", etoiles: 2, type: "inter" },
       { date: "2027-02-05", fin: "",           nom: "Championnats d'Europe cadets, juniors, U21", lieu: "Erevan (Arménie)",        niveau: "EKF", etoiles: 5, type: "inter" },
       { date: "2027-02-12", fin: "2027-02-14", nom: "Grand Prix Slovakia",                  lieu: "Bratislava (Slovaquie)",        niveau: "Open international", etoiles: 4, type: "inter" },
       { date: "2027-03-24", fin: "",           nom: "Championnats d'Europe seniors",       lieu: "Marseille (France)",            niveau: "EKF", etoiles: 5, type: "inter" },
@@ -169,6 +169,7 @@ window.CONTENU = {
     { jp: "Yoi",         dire: "yoï",          sens: "Prêt ! Position d'attente." },
     { jp: "Hajime",      dire: "ha-dji-mé",    sens: "Commencez !" },
     { jp: "Yame",        dire: "ya-mé",        sens: "Stop !" },
+    { jp: "Hikite",      dire: "hi-ki-té",     sens: "La main qui revient à la hanche, poing fermé, pendant que l'autre frappe ou bloque. Elle donne puissance et équilibre à la technique." },
     { jp: "Kiai",        dire: "ki-aï",        sens: "Le cri qui concentre l'énergie." },
     { jp: "Kime",        dire: "ki-mé",        sens: "La décision : toute la force au point d'impact." },
     { jp: "Niju kun",    dire: "ni-djou kounne", sens: "Les vingt préceptes laissés par Maître Gichin Funakoshi, fondateur du Shotokan. Le premier : le karaté commence et finit par le salut." },
