@@ -85,7 +85,8 @@ window.CONTENU = {
     entrainement: "au SKB Solesmes, sous la direction de Yves Bardreau",
     discipline: "Kata",
     classements: [
-      { rang: "13e", libelle: "française", detail: "Juniors filles, top français" },
+      { rang: "21e", libelle: "française", detail: "Juniors filles, Championnat de France 2026" },
+      { rang: "13e", libelle: "française", detail: "Seniors filles, Championnat de France 2026" },
       { rang: "321e", libelle: "mondiale", detail: "Juniors filles, classement WKF" }
     ],
     /* Résultats positifs : date (AAAA-MM-JJ), competition, lieu, place, categorie */
