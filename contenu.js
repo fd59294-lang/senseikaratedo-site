@@ -80,14 +80,14 @@ window.CONTENU = {
      de Yves Bardreau (champ « entrainement »). Ses résultats restent les siens : ne jamais les présenter
      comme ceux de Sensei Karaté Do, où elle est assistante de l'entraîneur. */
   competition: {
-    majLe: "2026-12-07",
+    majLe: "2026-12-14",
     athlete: "Julie",
     entrainement: "au SKB Solesmes, sous la direction de Yves Bardreau",
     discipline: "Kata",
     classements: [
       { rang: "21e", libelle: "française", detail: "Juniors filles, Championnat de France 2026" },
       { rang: "13e", libelle: "française", detail: "Seniors filles, Championnat de France 2026" },
-      { rang: "321e", libelle: "mondiale", detail: "Juniors filles, classement WKF" }
+      { rang: "320e", libelle: "mondiale", detail: "Juniors filles, classement WKF" }
     ],
     /* Résultats positifs : date (AAAA-MM-JJ), competition, lieu, place, categorie */
     palmares: [
@@ -101,14 +101,14 @@ window.CONTENU = {
        type : "qualif" = parcours obligatoire vers le Championnat de France (départemental, régional, France),
               "france" = autre compétition française, "inter" = compétition internationale. */
     calendrier: [
-      { date: "2026-12-09", fin: "",           nom: "Venice Cup",                           lieu: "Venise (Italie)",               niveau: "Open international", etoiles: 3, type: "inter" },
-      { date: "2026-12-10", fin: "",           nom: "Karate 1 Youth League",                lieu: "Venise (Italie)",               niveau: "WKF", etoiles: 4, type: "inter" },
+      { date: "2027-01-08", fin: "",           nom: "Karate 1 Series A Tbilissi",           lieu: "Tbilissi (Géorgie)",            niveau: "WKF", etoiles: 4, type: "inter" },
       { date: "2027-01-15", fin: "2027-01-17", nom: "Grand Prix Croatia",                   lieu: "Rijeka (Croatie)",              niveau: "Open international", etoiles: 3, type: "inter" },
       { date: "2027-01-16", fin: "",           nom: "Coupe Milon",                          lieu: "Luxembourg",                    niveau: "Open international", etoiles: 2, type: "inter" },
+      { date: "2027-01-29", fin: "",           nom: "Karate 1 Premier League Istanbul",     lieu: "Istanbul (Turquie)",            niveau: "WKF", etoiles: 5, type: "inter" },
       { date: "2027-02-05", fin: "",           nom: "Championnats d'Europe cadets, juniors, U21", lieu: "Erevan (Arménie)",        niveau: "EKF", etoiles: 5, type: "inter" },
       { date: "2027-02-12", fin: "2027-02-14", nom: "Grand Prix Slovakia",                  lieu: "Bratislava (Slovaquie)",        niveau: "Open international", etoiles: 4, type: "inter" },
       { date: "2027-03-24", fin: "",           nom: "Championnats d'Europe seniors",       lieu: "Marseille (France)",            niveau: "EKF", etoiles: 5, type: "inter" },
-      { date: "2027-04-10", fin: "2027-04-11", nom: "Coupe de France kata",                 lieu: "Villebon-sur-Yvette (91)",      niveau: "National, sur sélection", etoiles: 2, type: "france" }
+      { date: "2027-04-10", fin: "2027-04-11", nom: "Coupe de France kata",                 lieu: "Lieu à confirmer",              niveau: "National, sur sélection", etoiles: 2, type: "france" }
     ],
     /* Inscriptions de Julie pour la saison (1er septembre → 31 août), ordre chronologique.
        Le site n'affiche que la saison en cours : « Inscrite » tant que la date de fin n'est pas passée, puis « Terminée ». */
@@ -166,6 +166,7 @@ window.CONTENU = {
     { jp: "Obi",         dire: "o-bi",         sens: "La ceinture." },
     { jp: "Seiza",       dire: "sèï-za",       sens: "Position assise à genoux." },
     { jp: "Dachi",       dire: "da-tchi",      sens: "Position. Zenkutsu-dachi, kiba-dachi, kokutsu-dachi : chaque position porte ce nom." },
+    { jp: "Ayumi-ashi",  dire: "a-you-mi a-chi", sens: "Le pas en marchant : le pied arrière passe devant en frôlant le pied d'appui. C'est le déplacement de base en zenkutsu-dachi." },
     { jp: "Mokuso",      dire: "mo-kou-so",    sens: "Yeux fermés, on se concentre en silence." },
     { jp: "Yoi",         dire: "yoï",          sens: "Prêt ! Position d'attente." },
     { jp: "Hajime",      dire: "ha-dji-mé",    sens: "Commencez !" },
