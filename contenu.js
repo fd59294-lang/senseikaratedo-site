@@ -209,6 +209,7 @@ window.CONTENU = {
 
   /* Katas Shotokan : mouv = nombre de mouvements */
   katas: [
+    { nom: "Taikyoku Shodan", sens: "Grand ultime, 1er niveau", mouv: 20, note: "Le premier kata : un seul blocage, une seule attaque, une seule position. Sa simplicité oblige à soigner l'essentiel : posture, hanches, regard." },
     { nom: "Heian Shodan", sens: "Esprit paisible, 1er niveau", mouv: 21, note: "Le premier kata : gedan-barai, oi-zuki, age-uke, shuto-uke." },
     { nom: "Heian Nidan",  sens: "Esprit paisible, 2e niveau", mouv: 26, note: "Apparition de mae-geri et yoko-geri." },
     { nom: "Heian Sandan", sens: "Esprit paisible, 3e niveau", mouv: 20, note: "Travail en kiba-dachi et blocages combinés." },
