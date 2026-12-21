@@ -80,14 +80,14 @@ window.CONTENU = {
      de Yves Bardreau (champ « entrainement »). Ses résultats restent les siens : ne jamais les présenter
      comme ceux de Sensei Karaté Do, où elle est assistante de l'entraîneur. */
   competition: {
-    majLe: "2026-12-14",
+    majLe: "2026-12-21",
     athlete: "Julie",
     entrainement: "au SKB Solesmes, sous la direction de Yves Bardreau",
     discipline: "Kata",
     classements: [
       { rang: "21e", libelle: "française", detail: "Juniors filles, Championnat de France 2026" },
       { rang: "13e", libelle: "française", detail: "Seniors filles, Championnat de France 2026" },
-      { rang: "320e", libelle: "mondiale", detail: "Juniors filles, classement WKF" }
+      { rang: "342e", libelle: "mondiale", detail: "Juniors filles, classement WKF" }
     ],
     /* Résultats positifs : date (AAAA-MM-JJ), competition, lieu, place, categorie */
     palmares: [
@@ -103,12 +103,12 @@ window.CONTENU = {
     calendrier: [
       { date: "2027-01-08", fin: "",           nom: "Karate 1 Series A Tbilissi",           lieu: "Tbilissi (Géorgie)",            niveau: "WKF", etoiles: 4, type: "inter" },
       { date: "2027-01-15", fin: "2027-01-17", nom: "Grand Prix Croatia",                   lieu: "Rijeka (Croatie)",              niveau: "Open international", etoiles: 3, type: "inter" },
-      { date: "2027-01-16", fin: "",           nom: "Coupe Milon",                          lieu: "Luxembourg",                    niveau: "Open international", etoiles: 2, type: "inter" },
+      { date: "2027-01-16", fin: "",           nom: "Coupe Milon",                          lieu: "Bettembourg (Luxembourg)",      niveau: "Open international", etoiles: 2, type: "inter" },
       { date: "2027-01-29", fin: "",           nom: "Karate 1 Premier League Istanbul",     lieu: "Istanbul (Turquie)",            niveau: "WKF", etoiles: 5, type: "inter" },
       { date: "2027-02-05", fin: "",           nom: "Championnats d'Europe cadets, juniors, U21", lieu: "Erevan (Arménie)",        niveau: "EKF", etoiles: 5, type: "inter" },
       { date: "2027-02-12", fin: "2027-02-14", nom: "Grand Prix Slovakia",                  lieu: "Bratislava (Slovaquie)",        niveau: "Open international", etoiles: 4, type: "inter" },
       { date: "2027-03-24", fin: "",           nom: "Championnats d'Europe seniors",       lieu: "Marseille (France)",            niveau: "EKF", etoiles: 5, type: "inter" },
-      { date: "2027-04-10", fin: "2027-04-11", nom: "Coupe de France kata",                 lieu: "Lieu à confirmer",              niveau: "National, sur sélection", etoiles: 2, type: "france" }
+      { date: "2027-04-10", fin: "2027-04-11", nom: "Coupe de France kata",                 lieu: "Villebon-sur-Yvette (91)",      niveau: "National, sur sélection", etoiles: 2, type: "france" }
     ],
     /* Inscriptions de Julie pour la saison (1er septembre → 31 août), ordre chronologique.
        Le site n'affiche que la saison en cours : « Inscrite » tant que la date de fin n'est pas passée, puis « Terminée ». */
@@ -174,6 +174,7 @@ window.CONTENU = {
     { jp: "Hikite",      dire: "hi-ki-té",     sens: "La main qui revient à la hanche, poing fermé, pendant que l'autre frappe ou bloque. Elle donne puissance et équilibre à la technique." },
     { jp: "Kiai",        dire: "ki-aï",        sens: "Le cri qui concentre l'énergie." },
     { jp: "Kime",        dire: "ki-mé",        sens: "La décision : toute la force au point d'impact." },
+    { jp: "Dojo kun",    dire: "do-djo kounne", sens: "Les cinq maximes du dojo, récitées en fin de cours : chercher la perfection du caractère, être sincère, persévérer dans l'effort, respecter les autres, maîtriser son impulsivité." },
     { jp: "Niju kun",    dire: "ni-djou kounne", sens: "Les vingt préceptes laissés par Maître Gichin Funakoshi, fondateur du Shotokan. Le premier : le karaté commence et finit par le salut." },
     { jp: "Zanshin",     dire: "zan-chine",    sens: "Rester vigilant après la technique." },
     { jp: "Kihon",       dire: "ki-onne",      sens: "Les techniques de base." },
@@ -210,6 +211,7 @@ window.CONTENU = {
   /* Katas Shotokan : mouv = nombre de mouvements */
   katas: [
     { nom: "Taikyoku Shodan", sens: "Grand ultime, 1er niveau", mouv: 20, note: "Le premier kata : un seul blocage, une seule attaque, une seule position. Sa simplicité oblige à soigner l'essentiel : posture, hanches, regard." },
+    { nom: "Taikyoku Nidan", sens: "Grand ultime, 2e niveau", mouv: 20, note: "Même tracé que Taikyoku Shodan, mais les attaques montent au visage. On y travaille la précision sans perdre la posture." },
     { nom: "Heian Shodan", sens: "Esprit paisible, 1er niveau", mouv: 21, note: "Le premier kata : gedan-barai, oi-zuki, age-uke, shuto-uke." },
     { nom: "Heian Nidan",  sens: "Esprit paisible, 2e niveau", mouv: 26, note: "Apparition de mae-geri et yoko-geri." },
     { nom: "Heian Sandan", sens: "Esprit paisible, 3e niveau", mouv: 20, note: "Travail en kiba-dachi et blocages combinés." },
