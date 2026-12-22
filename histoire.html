@@ -200,7 +200,7 @@
       <h2 id="t-${esc(e.id)}">${esc(e.titre)}</h2>
       ${schema(e.schema)}
       <div class="corps"><div>${e.texte.map(p => `<p>${esc(p)}</p>`).join('')}</div>
-      ${e.legende ? `<dl class="vrai"><dt>Ce qu'on raconte</dt><dd>${esc(e.legende.dit)}</dd><dt class="sait">Ce qu'on sait</dt><dd>${esc(e.legende.sait)}</dd></dl>` : ''}</div>
+      ${e.legende ? `<dl class="vrai"><dt>${esc(e.legende.titre || "Ce qu'on raconte")}</dt><dd>${esc(e.legende.dit)}</dd><dt class="sait">Ce qu'on sait</dt><dd>${esc(e.legende.sait)}</dd></dl>` : ''}</div>
       ${e.sources ? `<p class="src">Pour aller plus loin : ${e.sources.map(s => `<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(' ')}</p>` : ''}
       <nav class="pas" aria-label="Autres épisodes">${i > 0 ? `<a href="#${esc(eps[i - 1].id)}">Épisode précédent</a>` : ''}${eps[i + 1] && visible(eps[i + 1], i + 1) ? `<a class="suiv" href="#${esc(eps[i + 1].id)}">Épisode suivant</a>` : ''}</nav>
     </div></article>`).join('');

@@ -1,4 +1,7 @@
-/* Histoire du karaté : un épisode par semaine, le jeudi à 18h.
+/* RÈGLE DE FRED, INVIOLABLE : ne rien inventer. Chaque fait doit venir d'une source lue, citée dans `sources`.
+   Un point incertain est écrit comme incertain ; un point sans source est retiré.
+
+   Histoire du karaté : un épisode par semaine, le jeudi à 18h.
    Un épisode s'affiche tout seul à partir de `publier_le` (heure de Paris). Rien à faire chaque semaine.
    Pour en ajouter un : copier un bloc, changer `id`, `publier_le` et les textes.
    Voir tous les épisodes avant leur date : histoire.html?apercu=1
@@ -22,13 +25,14 @@ window.HISTOIRE = [
     titre: "Il y a 4 000 ans, déjà des lutteurs",
     schema: {"type":"chemin","etapes":[{"t":"Vers 2000 av. J.-C.","s":"Égypte : les lutteurs de Beni Hassan"},{"t":"648 av. J.-C.","s":"Grèce : le pancrace aux Jeux olympiques"},{"t":"Ier siècle","s":"Chine : un livre cite six chapitres sur le combat à mains nues"}]},
     texte: [
-      "Se battre à mains nues est aussi vieux que l'humanité. Mais quand commence-t-on à l'étudier ? En Égypte, il y a environ 4 000 ans, des peintres couvrent les murs de tombes, à Beni Hassan, de plus de 400 couples de lutteurs. On dirait un manuel en images.",
+      "On se bat à mains nues depuis très longtemps. En Égypte, il y a environ 4 000 ans, des peintres couvrent les murs de tombes, à Beni Hassan, de plus de 400 couples de lutteurs.",
       "En 648 avant J.-C., les Grecs ajoutent le pancrace aux Jeux olympiques : poings, pieds, clés et étranglements, presque tout est permis.",
-      "Chaque peuple a donc inventé ses façons de combattre. Le karaté est une branche tardive de cette très longue histoire."
+      "Voilà des traces très anciennes de combat à mains nues, dans des régions très éloignées. Celles du karaté sont beaucoup plus récentes."
     ],
-    legende: { dit: "Le karaté descendrait du pancrace grec, transmis à l'Inde puis à la Chine par les soldats d'Alexandre le Grand.",
-               sait: "Aucune preuve. Un corps humain a deux bras et deux jambes : des peuples éloignés peuvent trouver les mêmes gestes sans se copier." },
-    sources: [["Lutteurs de Beni Hassan (en anglais)","https://egypt-museum.com/wrestling/"],["Histoire des arts martiaux (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/History_of_martial_arts"]]
+    legende: { titre: "Ce qu'on raconte",
+               dit: "Le karaté descendrait du pancrace grec, transmis à l'Inde puis à la Chine après les conquêtes d'Alexandre le Grand.",
+               sait: "Des chercheurs étudient l'influence des sports de combat grecs en Asie. Mais aucun lien direct avec le karaté n'est établi." },
+    sources: [["Lutteurs de Beni Hassan (en anglais)","https://egypt-museum.com/wrestling/"],["Histoire des arts martiaux (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/History_of_martial_arts"],["Sports de combat grecs vers l'Asie, L. Christopoulos (en anglais)","https://gwern.net/doc/history/2013-christopoulos.pdf"]]
   },
   {
     id: "shaolin", partie: "racines", publier_le: "2026-12-31T18:00:00+01:00", epoque: "Ve-XVIIe siècle",
@@ -39,7 +43,8 @@ window.HISTOIRE = [
       "Mais cette pierre ne parle d'aucune technique ni d'aucun entraînement. Les textes qui décrivent leur art viennent bien plus tard, sous la dynastie Ming. Leur spécialité est d'abord le bâton. Le combat à mains nues s'impose ensuite.",
       "Le nom est resté magique. À Okinawa, plusieurs écoles s'appellent Shorin-ryu : Shorin est la lecture japonaise de Shaolin."
     ],
-    legende: { dit: "Le moine indien Bodhidharma aurait créé la boxe de Shaolin, donc l'ancêtre du karaté.",
+    legende: { titre: "Ce qu'on raconte",
+               dit: "Le moine indien Bodhidharma aurait créé la boxe de Shaolin, donc l'ancêtre du karaté.",
                sait: "Les historiens ont remonté la piste : la légende vient d'un manuel de gymnastique daté de 1624, plus de mille ans après lui." },
     sources: [["Meir Shahar, The Shaolin Monastery (en anglais)","https://uhpress.hawaii.edu/title/the-shaolin-monastery-history-religion-and-the-chinese-martial-arts/"],["Shaolin (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Shaolin_kung_fu"]]
   },
@@ -49,25 +54,27 @@ window.HISTOIRE = [
     schema: {"type":"source","de":[{"t":"Les boxes populaires","s":"Le général compare les styles de son temps"},{"t":"L'armée","s":"Des soldats à former contre les pirates"}],"vers":{"t":"32 postures","s":"Un chapitre de son manuel militaire"}},
     texte: [
       "Vers 1560, les côtes chinoises sont attaquées par des pirates. Le général Qi Jiguang forme des troupes et écrit un grand manuel militaire. Un chapitre surprend : il y présente 32 postures de combat à mains nues.",
-      "C'est l'un des plus anciens textes connus sur la boxe chinoise. Il cite plusieurs styles de son époque et en garde les meilleurs gestes.",
-      "Son but n'est pas de gagner une bataille avec les poings. Il l'écrit : à la guerre, la main nue ne sert presque à rien. Mais elle assouplit le corps et sert de porte d'entrée au débutant. Voilà une idée que nous partageons encore au dojo."
+      "C'est l'un des plus anciens textes connus sur la boxe chinoise. Il cite plusieurs styles de son époque et propose une méthode simplifiée.",
+      "Son but n'est pas de gagner une bataille avec les poings. Il l'écrit : ces méthodes ne servent guère à la grande guerre. Mais elles habituent le corps à bouger et ouvrent la porte au débutant."
     ],
-    legende: { dit: "La boxe chinoise serait restée la même depuis des millénaires.",
-               sait: "Les styles que nous connaissons datent pour la plupart des derniers siècles. Avant Qi Jiguang, les textes précis sont rarissimes." },
-    sources: [["Le manuel de Qi Jiguang (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Jixiao_Xinshu"],["Traduction universitaire de son chapitre (en anglais)","https://apps.dtic.mil/sti/tr/pdf/ADA268051.pdf"]]
+    legende: { titre: "On pourrait croire",
+               dit: "Le général Qi comptait sur la boxe pour gagner ses batailles.",
+               sait: "Non. Il la voyait comme un exercice. Il a même retiré ce chapitre de la seconde version de son manuel, en 1584." },
+    sources: [["Le manuel de Qi Jiguang (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Jixiao_Xinshu"],["Traduction universitaire de son chapitre (en anglais)","https://apps.dtic.mil/sti/tr/pdf/ADA268051.pdf"],["Pourquoi Qi Jiguang a retiré ce chapitre (en anglais)","https://link.springer.com/content/pdf/10.1007/978-981-10-4163-1_4.pdf"]]
   },
   {
     id: "grue-blanche", partie: "racines", publier_le: "2027-01-14T18:00:00+01:00", epoque: "XVIIe-XIXe siècle",
     titre: "La femme qui se battait comme une grue",
-    schema: {"type":"chemin","etapes":[{"t":"Yongchun, Fujian","s":"Naissance de la boxe de la grue blanche"},{"t":"Fuzhou","s":"Le port où arrivent les gens d'Okinawa"},{"t":"Okinawa","s":"Le Bubishi, recopié par les maîtres"}]},
+    schema: {"type":"chemin","etapes":[{"t":"Yongchun, Fujian","s":"Naissance de la boxe de la grue blanche"},{"t":"Fuzhou","s":"Le port où arrivent les gens d'Okinawa"},{"t":"Okinawa","s":"Le Bubishi circule parmi les maîtres"}]},
     texte: [
-      "Au sud de la Chine, dans le Fujian, on raconte l'histoire de Fang Qiniang. Au XVIIe siècle, cette jeune femme observe une grue qui esquive et frappe du bec. Elle s'en inspire pour transformer la boxe apprise de son père.",
-      "La boxe de la grue blanche se répand dans la région, juste en face d'Okinawa. C'est l'un des styles chinois les plus proches des racines du karaté.",
-      "Un recueil en garde la trace : le Bubishi. Il rassemble des textes sur la grue blanche, les points vitaux, les remèdes et les saisies. Les maîtres d'Okinawa se le recopiaient à la main."
+      "Au sud de la Chine, dans le Fujian, la tradition attribue la boxe de la grue blanche à une femme, Fang Qiniang. Au XVIIe siècle, elle aurait transformé la boxe apprise de son père en s'inspirant de la grue.",
+      "Ce style naît à Yongchun, dans la province située en face d'Okinawa. L'okinawaïen Kanryo Higaonna l'aurait étudié à Fuzhou au XIXe siècle.",
+      "Un recueil chinois en garde la trace : le Bubishi. Il parle de la grue blanche, des points vitaux, des remèdes et des saisies. Il a beaucoup circulé parmi les maîtres d'Okinawa."
     ],
-    legende: { dit: "Fang Qiniang aurait tout inventé en regardant un oiseau.",
-               sait: "Son histoire est une tradition orale, avec plusieurs versions. Mais le style existe bien, et le Bubishi prouve qu'il était étudié à Okinawa." },
-    sources: [["La boxe de la grue blanche (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Fujian_White_Crane"],["Le Bubishi, Fighting Arts (en anglais)","https://fightingarts.com/enter-the-bubishi-part-1-introduction-origins/"]]
+    legende: { titre: "Ce qu'on raconte",
+               dit: "Fang Qiniang aurait créé seule la boxe de la grue blanche.",
+               sait: "Son histoire est une tradition, avec plusieurs versions. Le style, lui, existe bien, et le Bubishi en parle." },
+    sources: [["La boxe de la grue blanche (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Fujian_White_Crane"],["Le Bubishi, Fighting Arts (en anglais)","https://fightingarts.com/enter-the-bubishi-part-1-introduction-origins/"],["Higaonna à Fuzhou, université MSU Denver (en anglais)","https://msudenver.edu/wp-content/uploads/2025/01/Brothers-in-Strange-Lands-Rowdy-Scholar.pdf"]]
   },
   {
     id: "ryukyu", partie: "naissance", publier_le: "2027-01-21T18:00:00+01:00", epoque: "1372-1879",
@@ -75,12 +82,13 @@ window.HISTOIRE = [
     schema: {"type":"carte","legende":"Okinawa, en pleine mer entre la Chine et le Japon. Carte simplifiée."},
     texte: [
       "Le karaté ne naît ni en Chine ni à Tokyo, mais à Okinawa. L'île est alors le cœur d'un royaume indépendant, les Ryukyu, qui vit du commerce en mer.",
-      "Dès 1372, le royaume entretient des relations officielles avec la Chine. La tradition raconte qu'en 1392, des familles du Fujian s'installent près de Naha, à Kume. Des marchands, des lettrés et des envoyés voyagent dans les deux sens pendant des siècles. Les techniques de combat voyagent avec eux.",
+      "Dès 1372, le royaume entretient des relations officielles avec la Chine. La tradition raconte qu'en 1392, des familles du Fujian s'installent près de Naha, à Kume. Le commerce et les échanges avec la Chine durent des siècles.",
       "En 1609, le clan japonais de Satsuma envahit les Ryukyu. En 1879, le Japon annexe le royaume, qui devient la préfecture d'Okinawa."
     ],
-    legende: { dit: "Le karaté aurait été inventé en secret par des paysans désarmés, pour se défendre contre les samouraïs.",
-               sait: "Belle histoire, mais sans preuve solide. Les premiers maîtres connus viennent surtout de familles nobles ou au service du roi." },
-    sources: [["Royaume de Ryukyu (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Ryukyu_Kingdom"],["Gregory Smits, Asia-Pacific Journal (en anglais)","https://apjjf.org/wp-content/uploads/2023/11/article-2694.pdf"]]
+    legende: { titre: "On pourrait croire",
+               dit: "Le karaté aurait été inventé en secret par des paysans désarmés.",
+               sait: "Nous n'avons trouvé aucune preuve de cette histoire. Plusieurs maîtres connus, dont Funakoshi, venaient au contraire de familles nobles d'Okinawa." },
+    sources: [["Royaume de Ryukyu (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Ryukyu_Kingdom"],["Gregory Smits, Asia-Pacific Journal (en anglais)","https://apjjf.org/wp-content/uploads/2023/11/article-2694.pdf"],["Shuri-te et Tomari-te, Ryukyu Bugei (en anglais)","https://ryukyu-bugei.com/?p=4123"]]
   },
   {
     id: "techniques", partie: "naissance", publier_le: "2027-01-28T18:00:00+01:00", epoque: "XVIIIe siècle",
@@ -88,38 +96,41 @@ window.HISTOIRE = [
     schema: {"type":"source","de":[{"t":"Le te","s":"La « main » : les pratiques de combat d'Okinawa"},{"t":"La boxe du Fujian","s":"Sud de la Chine, dont le style de la grue blanche"}],"vers":{"t":"Tode 唐手","s":"La « main de Chine »"}},
     texte: [
       "À Okinawa, on appelle simplement cet art « te », la main. Il se mélange peu à peu avec les boxes chinoises, surtout celles du Fujian, dont la grue blanche.",
-      "Une trace écrite existe. En 1762, un bateau d'Okinawa s'échoue au Japon. Un lettré interroge les passagers et note leur récit : ils décrivent un Chinois, Kusanku, très habile au combat. Son nom est resté à un kata, que nous appelons Kanku.",
-      "Le karaté ancien n'était pas fait que de poings et de pieds. On y trouvait aussi des saisies, des clés et des projections. Beaucoup se cachent encore dans les katas."
+      "Une trace écrite existe. En 1762, un bateau d'Okinawa s'échoue au Japon. Un lettré interroge les passagers et note leur récit : ils décrivent un Chinois, Kusanku, qui montrait une technique de saisie. Un kata porte encore son nom : nous l'appelons Kanku.",
+      "Le karaté n'est pas fait que de poings et de pieds. Il comprend aussi des saisies, des clés et des projections, moins travaillées dans beaucoup de clubs aujourd'hui."
     ],
-    legende: { dit: "Kusanku aurait apporté à Okinawa le kata qui porte son nom.",
+    legende: { titre: "On pourrait croire",
+               dit: "Kusanku aurait apporté à Okinawa le kata qui porte son nom.",
                sait: "Le récit de 1762 décrit un homme habile en saisies, mais ne parle d'aucun kata. Le reste est une supposition." },
     sources: [["Kusanku et le récit d'Oshima (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/K%C5%ABsank%C5%AB"],["Le récit d'Oshima, par Jesse Enkamp (en anglais)","https://www.karatebyjesse.com/kusankun-the-oshima-incident"]]
   },
   {
     id: "trois-villes", partie: "naissance", publier_le: "2027-02-04T18:00:00+01:00", epoque: "XIXe siècle",
     titre: "Trois villes, trois couleurs",
-    schema: {"type":"branches","items":[{"t":"Shuri","s":"La ville du roi","d":"Sokon Matsumura, puis Anko Itosu. Rapide et direct."},{"t":"Tomari","s":"Le petit port","d":"Proche de Shuri, avec ses propres versions des katas."},{"t":"Naha","s":"Le grand port","d":"Kanryo Higaonna. Respiration, ancrage, courte distance."}]},
+    schema: {"type":"branches","items":[{"t":"Shuri","s":"La ville du roi","d":"Sokon Matsumura, puis Anko Itosu."},{"t":"Tomari","s":"Le petit port","d":"Kosaku Matsumora et Kokan Oyadomari."},{"t":"Naha","s":"Le grand port","d":"Kanryo Higaonna, puis Chojun Miyagi."}]},
     texte: [
       "Au XIXe siècle, on s'entraîne dans trois villes voisines. On parlera plus tard de Shuri-te, Tomari-te et Naha-te : la « main » de chaque ville.",
       "À Shuri, Sokon Matsumura sert les rois des Ryukyu et forme toute une génération, dont Anko Itosu. À Naha, Kanryo Higaonna (1853-1915) part étudier la boxe chinoise à Fuzhou, dans le Fujian, puis enseigne à son retour.",
       "Notre karaté Shotokan descend surtout de la lignée de Shuri."
     ],
-    legende: { dit: "Il y aurait eu trois écoles bien séparées, chacune avec ses secrets.",
-               sait: "Ces villes se touchent presque, et les maîtres se connaissaient. Le classement en trois styles est venu après coup." },
-    sources: [["Sokon Matsumura (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/S%C5%8Dkon_Matsumura"],["Higaonna à Fuzhou, université MSU Denver (en anglais)","https://msudenver.edu/wp-content/uploads/2025/01/Brothers-in-Strange-Lands-Rowdy-Scholar.pdf"]]
+    legende: { titre: "On pourrait croire",
+               dit: "Il y aurait eu trois écoles bien séparées.",
+               sait: "C'est surtout un repère géographique. Des maîtres comme Chotoku Kyan ont étudié à Shuri et à Tomari, et ces noms ne seraient apparus que dans les années 1910-1920." },
+    sources: [["Sokon Matsumura (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/S%C5%8Dkon_Matsumura"],["Higaonna à Fuzhou, université MSU Denver (en anglais)","https://msudenver.edu/wp-content/uploads/2025/01/Brothers-in-Strange-Lands-Rowdy-Scholar.pdf"],["Shuri-te et Tomari-te, Ryukyu Bugei (en anglais)","https://ryukyu-bugei.com/?p=4123"],["Motobu-ryu, sur le Tomari-te (en anglais)","https://medium.com/@motobu715/motobu-ch%C5%8Dki-is-tomari-te-1c70d1dc4e2c"]]
   },
   {
     id: "itosu", partie: "naissance", publier_le: "2027-02-11T18:00:00+01:00", epoque: "1900-1915",
     titre: "Itosu fait entrer le karaté à l'école",
-    schema: {"type":"chemin","etapes":[{"t":"Avant","s":"Un maître, quelques élèves, souvent en privé"},{"t":"Vers 1904","s":"Le karaté enseigné dans les écoles d'Okinawa"},{"t":"1908","s":"Itosu écrit ses dix préceptes"}]},
+    schema: {"type":"chemin","etapes":[{"t":"1901-1905","s":"Le karaté entre dans les écoles"},{"t":"Vers 1904","s":"Les cinq Pinan"},{"t":"1908","s":"La lettre en dix points"}]},
     texte: [
-      "Sans Anko Itosu (1831-1915), nous ne ferions sans doute pas de karaté à Haussy. Au début du XXe siècle, il obtient que cet art soit enseigné aux écoliers d'Okinawa.",
-      "Il faut alors tout adapter. On travaille en groupe, par étapes, avec des gestes moins dangereux. Pour les débutants, il met au point cinq katas courts : les Pinan, que nous appelons Heian.",
-      "En 1908, il résume sa vision dans une lettre en dix points. Le karaté y devient aussi une éducation du corps et du caractère."
+      "Anko Itosu (1831-1915) est l'homme qui a fait entrer le karaté dans les écoles d'Okinawa, au début du XXe siècle. Les sources donnent des dates entre 1901 et 1905.",
+      "Il faut alors l'adapter au programme scolaire. Itosu met au point cinq katas pour les élèves : les Pinan, que nous appelons Heian.",
+      "En 1908, il résume sa vision dans une lettre en dix points adressée aux autorités scolaires."
     ],
-    legende: { dit: "Itosu aurait inventé les Pinan à partir de rien.",
+    legende: { titre: "On pourrait croire",
+               dit: "Itosu aurait inventé les Pinan à partir de rien.",
                sait: "Il s'est appuyé sur des katas plus anciens, dont Kusanku, et sans doute sur une forme appelée Channan." },
-    sources: [["Anko Itosu (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Anko_Itosu"],["Les Pinan (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Pinan"]]
+    sources: [["Anko Itosu (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Anko_Itosu"],["Les Pinan (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Pinan"],["Le karaté à l'école, T. Oshiro (en anglais)","https://groups.oist.jp/node/3464"]]
   },
   {
     id: "funakoshi", partie: "naissance", publier_le: "2027-02-18T18:00:00+01:00", epoque: "1922",
@@ -128,9 +139,10 @@ window.HISTOIRE = [
     texte: [
       "Gichin Funakoshi (1868-1957) est instituteur à Okinawa. Au printemps 1922, il présente le karaté à Tokyo, lors d'une exposition du ministère de l'Éducation. Il apporte des photos de positions et de katas, collées sur de longs rouleaux.",
       "Jigoro Kano, le fondateur du judo, l'invite à faire une démonstration dans son dojo. Funakoshi pensait rentrer chez lui. Il restera.",
-      "Le judo a beaucoup inspiré la suite : la tenue blanche, les ceintures et les grades. Funakoshi décerne les premiers dan de karaté en 1924."
+      "Il enseigne ensuite dans la capitale. En avril 1924, il décerne les premiers dan de karaté. La même année, l'université Keio ouvre un club et le prend comme professeur."
     ],
-    legende: { dit: "Funakoshi serait le premier et le seul à avoir fait connaître le karaté au Japon.",
+    legende: { titre: "On pourrait croire",
+               dit: "Funakoshi serait le premier et le seul à avoir fait connaître le karaté au Japon.",
                sait: "Il a joué le rôle le plus important, mais Choki Motobu, Kenwa Mabuni et Chojun Miyagi y ont aussi enseigné." },
     sources: [["Funakoshi, Japan Karate Association (en anglais)","https://www.jka.or.jp/en/about-jka/supreme-master-funakoshi-gichin"],["Le club de l'université Keio (en anglais)","https://www.keio.ac.jp/en/about/public-relations/mita-hyoron/other/202205-1"]]
   },
@@ -143,46 +155,50 @@ window.HISTOIRE = [
       "Chomo Hanashiro emploie cette écriture dès 1905. Funakoshi et le club de l'université Keio l'adoptent autour de 1929. Le 25 octobre 1936, des maîtres réunis à Naha choisissent officiellement « main vide ».",
       "On ajoute aussi « do », la voie, comme dans judo ou kendo. C'est le « Do » de Sensei Karaté Do."
     ],
-    legende: { dit: "« Main vide » voudrait seulement dire « sans arme ».",
+    legende: { titre: "On pourrait croire",
+               dit: "« Main vide » voudrait seulement dire « sans arme ».",
                sait: "C'est le premier sens. Funakoshi y voyait aussi un esprit vidé de l'orgueil. Et le contexte a compté : le Japon des années 1930, en conflit avec la Chine, préférait un nom japonais." },
     sources: [["La réunion de 1936, compte rendu (en anglais)","https://www.oocities.org/sanzinsoo/meeting.html"],["Le changement de nom, Fighting Arts (en anglais)","https://fightingarts.com/whats-in-a-name/"]]
   },
   {
     id: "ecoles", partie: "naissance", publier_le: "2027-03-04T18:00:00+01:00", epoque: "Années 1930",
     titre: "Quatre grandes écoles",
-    schema: {"type":"branches","items":[{"t":"Shotokan","s":"Gichin Funakoshi","d":"Positions longues, puissance. C'est notre école."},{"t":"Goju-ryu","s":"Chojun Miyagi","d":"« Dur et souple » : respiration, courte distance."},{"t":"Shito-ryu","s":"Kenwa Mabuni","d":"Réunit Shuri et Naha, avec un très grand nombre de katas."},{"t":"Wado-ryu","s":"Hironori Otsuka","d":"« Voie de la paix » : esquives venues du jujitsu."}]},
+    schema: {"type":"branches","items":[{"t":"Shotokan","s":"Gichin Funakoshi","d":"Positions longues, puissance. C'est notre école."},{"t":"Goju-ryu","s":"Chojun Miyagi","d":"« Dur et souple », un nom tiré d'un vieux texte chinois."},{"t":"Shito-ryu","s":"Kenwa Mabuni","d":"Réunit l'enseignement d'Itosu et de Higaonna."},{"t":"Wado-ryu","s":"Hironori Otsuka","d":"Mélange de karaté et de jujitsu."}]},
     texte: [
-      "Dans les années 1930, les organisations japonaises d'arts martiaux demandent à chaque maître de donner un nom à son style. Les écoles que nous connaissons prennent forme à ce moment-là.",
+      "Dans les années 1930, le Butokukai, l'organisation japonaise des arts martiaux, enregistre les styles de karaté sous un nom. Les grandes écoles que nous connaissons prennent forme à ce moment-là.",
       "« Shoto » était le nom de poète de Funakoshi. Il veut dire « les vagues des pins », le bruit du vent dans les arbres. Ses élèves appellent son dojo Shotokan, la maison de Shoto.",
       "Shito-ryu vient des noms des deux maîtres de Mabuni : Itosu et Higaonna. Il existe bien d'autres écoles, à Okinawa comme ailleurs."
     ],
-    legende: { dit: "Funakoshi aurait créé une école nommée Shotokan.",
+    legende: { titre: "On pourrait croire",
+               dit: "Funakoshi aurait créé une école nommée Shotokan.",
                sait: "C'était le nom de son dojo, à Tokyo, détruit par les bombardements de 1945. Lui parlait simplement de karaté." },
-    sources: [["Kenwa Mabuni et le Shito-ryu (en anglais)","https://ryukyu-bugei.com/?p=5404"],["Le Shotokan (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Shotokan"]]
+    sources: [["Kenwa Mabuni et le Shito-ryu (en anglais)","https://ryukyu-bugei.com/?p=5404"],["Le Shotokan (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Shotokan"],["Wado-ryu (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Wad%C5%8D-ry%C5%AB"]]
   },
   {
     id: "evolution", partie: "naissance", publier_le: "2027-03-11T18:00:00+01:00", epoque: "1920-1950",
     titre: "Comment les techniques ont changé",
-    schema: {"type":"paires","tete":["À Okinawa","Au Japon","Pourquoi"],"items":[["Positions hautes","Positions longues et basses","Renforcer les jambes, travailler l'allonge"],["Courte distance","Longue distance","Le combat entre élèves"],["Un ou deux élèves","De grands groupes en ligne","L'école et l'université"],["Saisies et clés","Poings et pieds en avant","Se distinguer du judo"]]},
+    schema: {"type":"chemin","etapes":[{"t":"Okinawa","s":"Des positions plus hautes"},{"t":"Yoshitaka Funakoshi","s":"Positions basses, longue distance, nouveaux coups de pied"},{"t":"1935","s":"Le combat libre, selon une source"}]},
     texte: [
-      "Compare une vieille photo d'Okinawa et un cours d'aujourd'hui : ce n'est plus tout à fait le même karaté. En passant par les universités japonaises, il s'est allongé, abaissé et accéléré.",
-      "Yoshitaka Funakoshi (1906-1945), le fils de Gichin, a beaucoup compté dans ce changement. On lui attribue souvent les positions très basses et le développement de coups de pied comme mawashi-geri.",
-      "C'est aussi l'époque où le combat à deux, le kumite, prend sa place à côté du kihon et du kata."
+      "Le karaté enseigné au Japon dans les années 1930 n'est plus tout à fait celui d'Okinawa. Les positions s'abaissent, les attaques s'allongent.",
+      "Yoshitaka Funakoshi (1906-1945), le fils de Gichin, a beaucoup compté dans ce changement. On lui attribue des positions très basses et le développement de coups de pied comme mawashi-geri et yoko-geri.",
+      "Il se serait inspiré des positions basses du kendo et du iaido anciens. L'origine exacte de certains coups de pied reste discutée."
     ],
-    legende: { dit: "Le karaté d'aujourd'hui serait exactement celui des anciens maîtres.",
-               sait: "Il a toujours évolué. Funakoshi l'écrivait lui-même : le karaté de son époque n'était déjà plus celui de sa jeunesse." },
-    sources: [["Le Shotokan (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Shotokan"],["Le karaté (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Karate"]]
+    legende: { titre: "On pourrait croire",
+               dit: "Le karaté d'aujourd'hui serait exactement celui des anciens maîtres.",
+               sait: "Non. Funakoshi l'a dit lui-même : le karaté des lycéens de son époque était déjà très loin de celui qu'il avait appris enfant à Okinawa." },
+    sources: [["Yoshitaka Funakoshi (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Gig%C5%8D_Funakoshi"],["Yoshitaka Funakoshi, Study Karate Online (en anglais)","https://study-karate-online.blogspot.com/2016/04/yoshitakagigo-funakoshi1906-1945-master.html"],["La citation de Funakoshi (en anglais)","https://isshin-concentration.blogspot.com/2025/05/old-style-karate-top-12-ways-it-differs.html"]]
   },
   {
     id: "monde", partie: "naissance", publier_le: "2027-03-18T18:00:00+01:00", epoque: "1949-1975",
     titre: "Le karaté conquiert le monde, et la France",
     schema: {"type":"chemin","etapes":[{"t":"1949","s":"La Japan Karate Association"},{"t":"1970","s":"Premiers Mondiaux, à Tokyo"},{"t":"1972","s":"Paris : la France titrée par équipe"},{"t":"1975","s":"La fédération française reconnue"}]},
     texte: [
-      "Après la guerre, les élèves de Funakoshi s'organisent et envoient des instructeurs à l'étranger. Le karaté devient aussi un sport, avec des règles et des arbitres.",
-      "En France, le pionnier s'appelle Henry Plée. Né à Arras en 1923, presque un voisin, il fait connaître le karaté à Paris dans les années 1950. On l'appelle le père du karaté européen.",
+      "Après la guerre, les élèves de Funakoshi se regroupent. Ils fondent la Japan Karate Association en 1949.",
+      "En France, le pionnier s'appelle Henry Plée, né à Arras en 1923. On l'appelle le père du karaté français et européen. L'encyclopédie Larousse situe la première école française en 1957.",
       "En 1970, 33 pays se retrouvent à Tokyo pour les premiers championnats du monde. Deux ans plus tard, à Paris, la France remporte le titre par équipe."
     ],
-    legende: { dit: "Le Japon aurait toujours dominé le karaté sportif.",
+    legende: { titre: "On pourrait croire",
+               dit: "Le Japon aurait toujours dominé le karaté sportif.",
                sait: "En 1972, il quitte Paris sans une médaille. Les titres vont à la France et au Brésilien Luiz Watanabe." },
     sources: [["Mondiaux 1972 (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/1972_World_Karate_Championships"],["Karaté, encyclopédie Larousse","https://www.larousse.fr/encyclopedie/divers/karat%C3%A9/63741"],["Henry Plée (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Henry_Pl%C3%A9e"]]
   },
@@ -192,24 +208,26 @@ window.HISTOIRE = [
     schema: {"type":"chemin","etapes":[{"t":"Okinawa","s":"Matsumura, Itosu"},{"t":"Tokyo","s":"Funakoshi"},{"t":"Paris","s":"Les pionniers français"},{"t":"Haussy","s":"Sensei Karaté Do, depuis 2023"}]},
     texte: [
       "En août 2021, le karaté entre aux Jeux olympiques, à Tokyo. Le Français Steven Da Costa gagne l'or en combat, en moins de 67 kg. En kata, l'or masculin revient à Ryo Kiyuna, né à Okinawa. La boucle est bouclée.",
-      "Le karaté n'était pas au programme de Paris en 2024 et ne sera pas à celui de Los Angeles en 2028. Il se pratique pourtant partout : la France compte près de 250 000 licenciés.",
-      "Et depuis 2023, un petit dojo du Cambrésis continue l'histoire. À chaque salut, tu ajoutes une ligne."
+      "Le karaté n'était pas au programme de Paris en 2024 et ne sera pas à celui de Los Angeles en 2028. La France compte pourtant près de 250 000 licenciés en 2024, selon la Ville de Paris.",
+      "Et depuis 2023, on pratique aussi à Haussy."
     ],
-    legende: { dit: "Le karaté serait soit un sport, soit un art martial.",
-               sait: "Il est les deux, et aussi une éducation. Itosu le défendait déjà dans les écoles, il y a plus de cent ans." },
-    sources: [["Lettre ouverte de la FFKaraté, 2021","https://www.ffkarate.fr/wp-content/uploads/2021/08/Lettre-ouverte-karate-2024.pdf"],["Le karaté aux Jeux (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Karate_at_the_Summer_Olympics"],["Ville de Paris, 2025","https://www.paris.fr/pages/ou-faire-du-karate-a-paris-30017"]]
+    legende: { titre: "On pourrait croire",
+               dit: "Le karaté serait un sport olympique permanent.",
+               sait: "Non. Il n'a été au programme qu'une seule fois, à Tokyo." },
+    sources: [["Lettre ouverte de la FFKaraté, 2021","https://www.ffkarate.fr/wp-content/uploads/2021/08/Lettre-ouverte-karate-2024.pdf"],["Le karaté aux Jeux (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Karate_at_the_Summer_Olympics"],["Ville de Paris, 2025","https://www.paris.fr/pages/ou-faire-du-karate-a-paris-30017"],["Ryo Kiyuna, champion olympique (en anglais)","https://olympics.com/en/news/kiyuna-ryo-wins-gold-in-men-s-kata"]]
   },
   {
     id: "katas", partie: "katas", publier_le: "2027-04-01T18:00:00+02:00", epoque: "Les katas",
     titre: "Le kata, un livre sans papier",
     schema: {"type":"branches","items":[{"t":"Les anciens","s":"Origine chinoise ou inconnue","d":"Kanku, Bassai, Hangetsu, Empi…"},{"t":"Ceux de l'école","s":"Itosu, début du XXe siècle","d":"Les cinq Heian, pour apprendre par étapes."},{"t":"Les plus récents","s":"Japon, XXe siècle","d":"Les Taikyoku : une seule idée, répétée."}]},
     texte: [
-      "Comment transmettre un art du combat presque sans écrits ? En le faisant apprendre par cœur au corps. C'est le rôle du kata : une suite de gestes qui garde les techniques en mémoire.",
-      "Un kata n'est pas figé. Chaque maître l'a un peu modifié, et c'est pourquoi le même kata change d'une école à l'autre.",
-      "Au dojo, on commence par les plus récents, Taikyoku puis Heian, avant de remonter vers les plus anciens. On apprend donc l'histoire à l'envers !"
+      "Le kata est une suite de gestes codifiée. Il a servi à conserver et à transmettre des techniques de combat, à une époque où les textes étaient rares.",
+      "Un kata n'est pas figé. Plusieurs maîtres les ont modifiés, et le même kata change d'une école à l'autre.",
+      "Au dojo, on commence par les plus récents, Taikyoku puis Heian, avant d'aller vers des katas plus anciens."
     ],
-    legende: { dit: "Un kata serait un combat contre des adversaires qui arrivent de tous les côtés.",
-               sait: "On y voit plutôt une collection de réponses à des situations. L'étude de leur sens s'appelle le bunkai." },
+    legende: { titre: "On pourrait croire",
+               dit: "Un kata serait resté identique depuis sa création.",
+               sait: "Non. Itosu, puis Funakoshi, ont par exemple modifié plusieurs des katas qu'ils enseignaient." },
     sources: [["Les katas de karaté (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Karate_kata"],["Les 15 katas de Funakoshi, Fighting Arts (en anglais)","https://fightingarts.com/?p=6250"]]
   },
   {
@@ -218,10 +236,11 @@ window.HISTOIRE = [
     schema: {"type":"branches","items":[{"t":"Les 15 de Funakoshi","s":"Enseignés dès 1922","d":"5 Heian, 3 Tekki, Bassai Dai, Kanku Dai, Empi, Hangetsu, Jion, Jitte, Gankaku."},{"t":"Les 11 ajoutés","s":"Surtout à partir des années 1930","d":"Bassai Sho, Kanku Sho, Chinte, Jiin, Meikyo, Wankan, Nijushiho, Sochin, Unsu, Gojushiho Dai et Sho."}]},
     texte: [
       "On compte en général 26 katas en Shotokan, plus les Taikyoku. Ils ne sont pas arrivés tous ensemble.",
-      "Gichin Funakoshi en emporte 15 à Tokyo et les décrit dans ses livres. Les autres entrent dans l'école plus tard, en grande partie grâce à son fils Yoshitaka et à Kenwa Mabuni, le fondateur du Shito-ryu, qui connaissait un nombre immense de katas.",
+      "Gichin Funakoshi en enseigne 15 à Tokyo et les décrit dans ses livres. Les autres rejoignent le programme plus tard, surtout dans les années 1930. Pour plusieurs d'entre eux, on cite le rôle de son fils Yoshitaka et de Kenwa Mabuni, le fondateur du Shito-ryu.",
       "Dans les prochains épisodes, nous les prenons famille par famille : d'où ils viennent, qui les a transmis, et ce que l'on ignore encore."
     ],
-    legende: { dit: "Les 26 katas formeraient un ensemble ancien, pensé d'un bloc.",
+    legende: { titre: "On pourrait croire",
+               dit: "Les 26 katas formeraient un ensemble ancien, pensé d'un bloc.",
                sait: "C'est une collection. Elle réunit des katas de Shuri, de Tomari et de Naha, remaniés à des époques différentes." },
     sources: [["Comparatif des katas par style, Penn State (en anglais)","https://sites.psu.edu/shotokan/files/2018/11/KataSyllabusByStyle-2l75imj.pdf"],["Les 15 katas de Funakoshi, Joe Swift (en anglais)","https://fightingarts.com/?p=6249"]]
   },
@@ -230,13 +249,14 @@ window.HISTOIRE = [
     titre: "Pourquoi nos katas ont changé de nom",
     schema: {"type":"paires","tete":["À Okinawa","En Shotokan","Le sens"],"items":[["Pinan","Heian","Paix et tranquillité"],["Naihanchi","Tekki","Cavalier de fer"],["Passai","Bassai","Prendre la forteresse"],["Kushanku","Kanku","Regarder le ciel"],["Wanshu","Empi","Vol de l'hirondelle"],["Chinto","Gankaku","Grue sur un rocher"],["Seisan","Hangetsu","Demi-lune"]]},
     texte: [
-      "En arrivant au Japon, les katas portaient des noms d'Okinawa ou de Chine, difficiles à comprendre pour les élèves de Tokyo. Funakoshi leur donne des noms japonais, souvent très imagés.",
-      "D'autres écoles ont gardé les noms anciens. En compétition, il est donc normal d'entendre annoncer Kushanku ou Seisan.",
+      "Les katas d'Okinawa portaient souvent des noms d'origine chinoise. Pour faire connaître le karaté au Japon, Funakoshi leur donne des noms japonais.",
+      "D'autres écoles ont gardé les noms anciens. Selon le style, on parle donc de Kushanku ou de Kanku, de Seisan ou de Hangetsu.",
       "Un piège à connaître : Funakoshi a aussi inversé les deux premiers Pinan. Notre Heian Shodan correspond au Pinan Nidan des autres écoles."
     ],
-    legende: { dit: "Le nom d'un kata expliquerait toujours son contenu.",
+    legende: { titre: "On pourrait croire",
+               dit: "Le nom d'un kata expliquerait toujours son contenu.",
                sait: "Parfois seulement. Dans Kanku, le premier geste regarde bien le ciel. Mais le sens d'origine de Passai ou de Naihanchi reste discuté." },
-    sources: [["Tableau des noms de katas (en anglais)","https://www.oocities.org/matsubayashiryu/kata_history.html"],["Passai (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Passai"]]
+    sources: [["Tableau des noms de katas (en anglais)","https://www.oocities.org/matsubayashiryu/kata_history.html"],["Passai (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Passai"],["L'ordre des Heian, Kanzenki (en anglais)","https://garenewing.co.uk/kanzenki/kata_01Hshodan.php"]]
   },
   {
     id: "taikyoku", partie: "katas", publier_le: "2027-04-22T18:00:00+02:00", epoque: "Les katas",
@@ -247,9 +267,10 @@ window.HISTOIRE = [
       "Il fallait enseigner à de grands groupes d'étudiants. L'idée est simple : garder le tracé de Heian Shodan et enlever tout le reste.",
       "Taikyoku s'écrit 太極, comme le « tai-chi » chinois. On traduit par « grand ultime » ou « cause première » : le point d'où tout part."
     ],
-    legende: { dit: "Taikyoku serait un kata pour enfants.",
-               sait: "Funakoshi voyait au contraire dans ce kata très simple un exercice auquel l'expert finit par revenir." },
-    sources: [["Taikyoku (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Taikyoku"]]
+    legende: { titre: "On pourrait croire",
+               dit: "Taikyoku serait seulement un kata de débutant.",
+               sait: "Funakoshi écrit dans Karate-do Kyohan qu'il est facile à apprendre, mais que l'expert y revient comme exercice ultime." },
+    sources: [["Taikyoku (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Taikyoku"],["La citation de Funakoshi, André Bertel (en anglais)","https://andrebertel.blogspot.com/2023/12/taikyoku.html"]]
   },
   {
     id: "heian", partie: "katas", publier_le: "2027-04-29T18:00:00+02:00", epoque: "Les katas",
@@ -260,7 +281,8 @@ window.HISTOIRE = [
       "Choki Motobu, qui l'a connu, raconte une scène étonnante. Il voit un jour des élèves faire un kata qu'il connaissait sous le nom de Channan, un peu différent. Itosu lui répond que la forme a changé, et que les élèves préfèrent le nom Pinan.",
       "Pinan et Heian s'écrivent avec les mêmes signes, 平安 : paix et tranquillité. Seule la prononciation change."
     ],
-    legende: { dit: "Itosu aurait appris ces katas d'un naufragé chinois.",
+    legende: { titre: "Ce qu'on raconte",
+               dit: "Itosu aurait appris ces katas d'un naufragé chinois.",
                sait: "C'est une théorie parmi d'autres. Les témoins directs, dont Motobu, désignent Itosu comme leur créateur." },
     sources: [["Pinan et Naihanchi, Joe Swift (en anglais)","https://fightingarts.com/?p=6250"],["Channan, le kata perdu ? (en anglais)","https://fightingarts.com/?p=5121"]]
   },
@@ -271,23 +293,25 @@ window.HISTOIRE = [
     texte: [
       "Trois katas, une seule ligne, une seule position : kiba-dachi, le cavalier. Tekki Shodan est le plus ancien. C'était un kata de base à Okinawa, avant l'arrivée des Pinan.",
       "Nidan et Sandan sont le plus souvent attribués à Itosu. Autre hypothèse : les trois formaient au départ un seul long kata, coupé ensuite.",
-      "Choki Motobu, combattant célèbre, en faisait le cœur de sa pratique. Funakoshi, lui, raconte avoir passé environ dix ans sur ces trois katas."
+      "Choki Motobu, combattant célèbre, accordait une grande importance à ce kata. Funakoshi, lui, raconte avoir passé dix ans sur les trois."
     ],
-    legende: { dit: "On se déplacerait de côté parce qu'on se bat dos à un mur, ou sur un bateau.",
-               sait: "Aucune source solide ne le confirme. On y voit plutôt du combat rapproché : saisies, contrôles et coups courts." },
-    sources: [["Naihanchi (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Naihanchi"],["Naihanchi, par Iain Abernethy (en anglais)","https://iainabernethy.co.uk/node/25"]]
+    legende: { titre: "On pourrait croire",
+               dit: "On se déplacerait de côté parce qu'on se bat dos à un mur, ou sur un bateau.",
+               sait: "Nous n'avons trouvé aucune source qui le prouve. Plusieurs auteurs y voient du combat rapproché et des saisies." },
+    sources: [["Naihanchi (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Naihanchi"],["Naihanchi, par Iain Abernethy (en anglais)","https://iainabernethy.co.uk/node/25"],["Naihanchi, Joe Swift (en anglais)","https://fightingarts.com/?p=6250"]]
   },
   {
     id: "bassai", partie: "katas", publier_le: "2027-05-13T18:00:00+02:00", epoque: "Les katas",
     titre: "Bassai, une forteresse aux mille versions",
     schema: {"type":"chemin","etapes":[{"t":"Matsumura","s":"La version la plus chinoise"},{"t":"Oyadomari","s":"La version de Tomari"},{"t":"Itosu","s":"Passai Dai, notre Bassai Dai"}]},
     texte: [
-      "Passai est sans doute le kata d'Okinawa qui a le plus de versions connues. Chaque maître avait la sienne. La nôtre, Bassai Dai, vient d'Anko Itosu.",
-      "On traduit souvent par « prendre la forteresse ». Cela va bien à ce kata puissant, mais cette traduction est venue tard. Le sens d'origine est perdu : certains y entendent « léopard et lion », d'autres « huit forteresses », d'autres un nom propre.",
+      "Passai est sans doute le kata d'Okinawa qui a le plus de versions connues. La nôtre, Bassai Dai, vient d'Anko Itosu.",
+      "On traduit souvent par « prendre la forteresse ». Mais le sens d'origine est discuté : certains y entendent « léopard et lion », d'autres « huit forteresses », d'autres un nom propre.",
       "Bassai Sho, le petit frère, est attribué à Itosu. Funakoshi ne l'avait pas mis dans ses 15 katas."
     ],
-    legende: { dit: "Bassai voudrait dire, depuis toujours, « prendre la forteresse ».",
-               sait: "Au départ, le nom ne s'écrivait qu'avec des sons. Les signes ont été choisis après, pour lui donner un sens." },
+    legende: { titre: "On pourrait croire",
+               dit: "Bassai voudrait dire, depuis toujours, « prendre la forteresse ».",
+               sait: "Le nom ancien est Passai. C'est en 1935 que Funakoshi adopte les signes et la prononciation Bassai." },
     sources: [["Passai, Joe Swift (en anglais)","https://fightingarts.com/?p=6250"],["Passai (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Passai"]]
   },
   {
@@ -295,13 +319,14 @@ window.HISTOIRE = [
     titre: "Kanku, le visiteur de 1762",
     schema: {"type":"chemin","etapes":[{"t":"1762","s":"Un récit écrit cite Koshankin"},{"t":"Kushanku","s":"Plusieurs lignées à Okinawa"},{"t":"Kanku","s":"« Regarder le ciel », selon Funakoshi"}]},
     texte: [
-      "Rares sont les katas liés à un document daté. En 1762, le lettré Tobe Ryoen interroge les passagers d'un bateau d'Okinawa échoué au Japon. L'un d'eux décrit un Chinois, Koshankin, qui montrait une technique de saisie.",
-      "Notre kata porte son nom. Funakoshi l'a rebaptisé Kanku, « regarder le ciel », d'après le premier geste : les mains montent et encadrent le ciel.",
+      "En 1762, le lettré Tobe Ryoen interroge les passagers d'un bateau d'Okinawa échoué au Japon. L'un d'eux décrit un Chinois, Koshankin, qui montrait une technique de saisie.",
+      "Notre kata porterait son nom. Funakoshi l'a rebaptisé Kanku, « regarder le ciel ».",
       "Kanku Dai est l'un de nos plus longs katas. Itosu y a puisé pour créer les Heian. Kanku Sho, plus court, lui est attribué aussi."
     ],
-    legende: { dit: "Ce serait un kata de combat de nuit, où l'on cherche l'adversaire dans le noir.",
+    legende: { titre: "Ce qu'on raconte",
+               dit: "Ce serait un kata de combat de nuit, où l'on cherche l'adversaire dans le noir.",
                sait: "Le chercheur Joe Swift n'a trouvé cette idée dans aucune source ancienne. Et on ignore si Koshankin était un nom, un titre ou un surnom." },
-    sources: [["Kushanku, Joe Swift (en anglais)","https://fightingarts.com/?p=6250"],["Le récit d'Oshima (en anglais)","https://www.karatebyjesse.com/kusankun-the-oshima-incident"]]
+    sources: [["Kushanku, Joe Swift (en anglais)","https://fightingarts.com/?p=6250"],["Le récit d'Oshima (en anglais)","https://www.karatebyjesse.com/kusankun-the-oshima-incident"],["Kanku Sho, GKR Karate (en anglais)","https://gkrkarate.com/?p=1273"]]
   },
   {
     id: "empi", partie: "katas", publier_le: "2027-05-27T18:00:00+02:00", epoque: "Les katas",
@@ -312,33 +337,36 @@ window.HISTOIRE = [
       "On l'attribue souvent à Wang Ji, envoyé de l'empereur de Chine en 1683. L'homme a existé, son voyage est bien documenté, il a même écrit un livre sur les Ryukyu.",
       "Mais rien ne le relie au kata. C'était un lettré de haut rang, resté quelques mois. L'historien Andreas Quast, qui a cherché, propose une piste plus simple : à Okinawa, « wansu » se disait pour « prince »."
     ],
-    legende: { dit: "Empi serait le kata d'un ambassadeur expert en boxe chinoise.",
+    legende: { titre: "Ce qu'on raconte",
+               dit: "Empi serait le kata d'un ambassadeur expert en boxe chinoise.",
                sait: "Possible, mais jamais prouvé. Les premiers livres de Funakoshi n'écrivaient déjà plus ce nom qu'avec des sons : son sens était oublié." },
     sources: [["Wanshu et Wang Ji, Ryukyu Bugei (en anglais)","https://ryukyu-bugei.com/?p=4675"],["Wanshu, Joe Swift (en anglais)","https://fightingarts.com/?p=6252"]]
   },
   {
     id: "hangetsu", partie: "katas", publier_le: "2027-06-03T18:00:00+02:00", epoque: "Les katas",
     titre: "Hangetsu, vu par l'envoyé de Chine",
-    schema: {"type":"chemin","etapes":[{"t":"Fujian","s":"Une parenté probable avec la grue blanche"},{"t":"1867","s":"Seisan montré devant un envoyé chinois"},{"t":"Hangetsu","s":"« Demi-lune », comme le pas du kata"}]},
+    schema: {"type":"chemin","etapes":[{"t":"Fujian","s":"Un lien possible avec la grue blanche"},{"t":"1867","s":"Seisan montré devant un envoyé chinois"},{"t":"Hangetsu","s":"« Demi-lune », le nom donné par Funakoshi"}]},
     texte: [
-      "Le 24 mars 1867, à Shuri, Seisho Aragaki présente son art devant un envoyé chinois. Au programme figure Seisan : c'est l'une des plus anciennes démonstrations de kata dont on ait la date.",
+      "Le 24 mars 1867, à Shuri, Seisho Aragaki présente son art devant un envoyé chinois. Il y montre Seisan. C'est la plus ancienne trace datée que nous ayons trouvée pour ce kata.",
       "Seisan est notre Hangetsu. Son nom veut dire « treize ». Treize quoi ? Techniques, énergies, principes : personne ne le sait.",
-      "Avec sa respiration et ses positions serrées, il ne ressemble à aucun autre kata Shotokan. Il rappelle les katas de Naha. Funakoshi l'a rebaptisé « demi-lune », comme l'arc que dessine le pied."
+      "Funakoshi l'a rebaptisé Hangetsu, « demi-lune ». On trouve des versions de Seisan à Shuri, à Tomari et à Naha."
     ],
-    legende: { dit: "Il aurait été créé par un Chinois appelé Seishan.",
+    legende: { titre: "Ce qu'on raconte",
+               dit: "Il aurait été créé par un Chinois appelé Seishan.",
                sait: "Sans fondement, selon Joe Swift. Certains pensent que Funakoshi l'aurait appris à Tomari, et non de ses maîtres de Shuri." },
     sources: [["Seisan, Joe Swift (en anglais)","https://fightingarts.com/?p=6252"],["Seisho Aragaki (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Arakaki_Seish%C5%8D"]]
   },
   {
     id: "jion", partie: "katas", publier_le: "2027-06-10T18:00:00+02:00", epoque: "Les katas",
     titre: "Jion, Jitte, Jiin : les trois frères",
-    schema: {"type":"branches","items":[{"t":"Jion","s":"Le nom d'un temple ?","d":"Les bases du Shotokan, grandes et franches."},{"t":"Jitte","s":"« Dix mains »","d":"Court et solide. Peut-être un ancien kata de bâton."},{"t":"Jiin","s":"Le plus rare","d":"Sorti du programme de la JKA, gardé par d'autres groupes."}]},
+    schema: {"type":"branches","items":[{"t":"Jion","s":"Le nom d'un temple ?","d":"Il fait travailler les positions de base : zenkutsu-dachi et kiba-dachi."},{"t":"Jitte","s":"« Dix mains »","d":"24 mouvements. Peut-être un ancien kata de bâton, sans preuve."},{"t":"Jiin","s":"Hors des 15 de Funakoshi","d":"Sorti du programme de la JKA, gardé par d'autres groupes."}]},
     texte: [
       "Ces trois katas commencent par le même geste : le poing droit dans la main gauche. C'est un salut que l'on retrouve dans la boxe chinoise. On les rattache à Tomari, le petit port d'Okinawa.",
       "Jion et Jitte font partie des 15 katas de Funakoshi. Dès 1914, il décrit Jitte dans un journal. Itosu, qui a modifié tant de katas, semble avoir peu touché à ceux-là.",
-      "Jiin a eu moins de chance. Le manuel de référence de Masatoshi Nakayama ne le reprend pas, et beaucoup de clubs ne l'enseignent plus."
+      "Jiin a eu moins de chance. Le manuel de référence de Masatoshi Nakayama ne le reprend pas, et la JKA l'a retiré de son programme."
     ],
-    legende: { dit: "Jion viendrait d'un temple chinois du même nom, le Jion-ji.",
+    legende: { titre: "Ce qu'on raconte",
+               dit: "Jion viendrait d'un temple chinois du même nom, le Jion-ji.",
                sait: "Le maître Hirokazu Kanazawa l'a supposé, à cause du nom. Aucun document ne le confirme." },
     sources: [["Le groupe Jion (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Jion_kata_group"],["Jitte et Jion, Joe Swift (en anglais)","https://fightingarts.com/?p=6252"],["Jiin, Richard Overill (en anglais)","https://nms.kcl.ac.uk/richard.overill/Ji'in.pdf"]]
   },
@@ -348,11 +376,12 @@ window.HISTOIRE = [
     schema: {"type":"source","de":[{"t":"Un naufragé d'Annan","s":"Il enseigne à Tomari, puis rentre chez lui"}],"vers":{"t":"Un kata par élève","s":"Chinto (Gankaku), Chinte, Jiin, Jitte"}},
     texte: [
       "En janvier 1914, Funakoshi publie un article dans un journal d'Okinawa, d'après les souvenirs de son maître Asato. Il y raconte qu'un naufragé venu d'« Annan » a enseigné à Tomari. Pressé de repartir, il aurait confié un kata différent à chaque élève.",
-      "Chinto est devenu Gankaku, « la grue sur un rocher », pour ses équilibres sur une jambe. Notre version vient d'Itosu.",
-      "Chinte veut dire « mains rares ». On y trouve des gestes absents des autres katas Shotokan : grands cercles, main ouverte, pique des doigts. Funakoshi a voulu le renommer Shoin. Ses élèves n'ont pas suivi."
+      "Chinto est devenu Gankaku, « la grue sur un rocher ». Notre version vient de la lignée d'Itosu.",
+      "Chinte veut dire « mains rares ». On y trouve des techniques absentes des autres katas Shotokan : gestes circulaires, main ouverte, pique des doigts. Funakoshi a voulu le renommer Shoin. Ses élèves n'ont pas suivi."
     ],
-    legende: { dit: "Chinto serait un pirate chinois que Matsumura n'arrivait pas à battre.",
-               sait: "Belle scène, mais sans preuve. Le texte de 1914 parle seulement d'un naufragé, et sans doute de Matsumora, de Tomari, plutôt que de Matsumura." },
+    legende: { titre: "Ce qu'on raconte",
+               dit: "Chinto serait un pirate chinois que Matsumura n'arrivait pas à battre.",
+               sait: "Rien ne le confirme. Le texte de 1914 parle seulement d'un naufragé, et sans doute de Matsumora, de Tomari, plutôt que de Matsumura." },
     sources: [["Chinto, Joe Swift (en anglais)","https://fightingarts.com/?p=6252"],["Chinte, Richard Overill (en anglais)","https://nms.kcl.ac.uk/richard.overill/Chinte.pdf"]]
   },
   {
@@ -364,33 +393,36 @@ window.HISTOIRE = [
       "Wankan est le plus mystérieux. À Tomari, Kokan Oyadomari (1827-1905) l'enseignait. En Shotokan, il serait arrivé avec Yoshitaka Funakoshi, mort en 1945 avant d'avoir fini de l'adapter.",
       "Cela expliquerait pourquoi il s'arrête si vite. Dans les autres écoles, Wankan est nettement plus long."
     ],
-    legende: { dit: "Wankan serait la couronne des rois d'Okinawa.",
+    legende: { titre: "Ce qu'on raconte",
+               dit: "Wankan serait la couronne des rois d'Okinawa.",
                sait: "Traduction douteuse : les rois des Ryukyu ne portaient pas ce genre de couronne. Et le rôle de Yoshitaka repose sur un témoignage oral." },
     sources: [["Wankan, Richard Overill (en anglais)","https://nms.kcl.ac.uk/richard.overill/Wankan.pdf"],["Meikyo et Rohai, Richard Overill (en anglais)","https://nms.kcl.ac.uk/richard.overill/Meikyo-rohai.pdf"]]
   },
   {
     id: "aragaki", partie: "katas", publier_le: "2027-07-01T18:00:00+02:00", epoque: "Les katas",
     titre: "Nijushiho, Sochin, Unsu : l'héritage d'Aragaki",
-    schema: {"type":"chemin","etapes":[{"t":"Seisho Aragaki","s":"1840-1918, okinawaïen formé à la boxe chinoise"},{"t":"Kenwa Mabuni","s":"Il conserve ses katas"},{"t":"Yoshitaka Funakoshi","s":"Il les apporte au Shotokan"}]},
+    schema: {"type":"chemin","etapes":[{"t":"Seisho Aragaki","s":"1840-1918, okinawaïen formé à la boxe chinoise"},{"t":"Kenwa Mabuni","s":"Il les aurait transmis"},{"t":"Yoshitaka Funakoshi","s":"Il les aurait apportés au Shotokan"}]},
     texte: [
       "Le même Aragaki qui montra Seisan en 1867 est lié à trois autres katas : Niseishi, Sochin et Unsu. Il n'a pas fondé d'école, mais il a formé ou influencé plusieurs grands maîtres.",
-      "Ces katas passent par Kenwa Mabuni. Dans les années 1930, Yoshitaka Funakoshi les étudie avec lui et les adapte au style Shotokan.",
-      "Le changement est visible. Son Sochin repose sur une position basse et enracinée, fudo-dachi, là où l'ancien utilisait des positions plus courtes. Unsu, « mains en nuage », et son saut tournant sont devenus un grand classique de compétition."
+      "On raconte que Kenwa Mabuni les a enseignés à Yoshitaka Funakoshi, qui les a fait entrer dans le Shotokan dans les années 1930.",
+      "Pour Sochin, le changement est visible. La version Shotokan repose sur une position basse et enracinée, fudo-dachi. L'ancienne utilisait la position du chat, neko-ashi-dachi."
     ],
-    legende: { dit: "Unsu serait un kata Shotokan moderne, fait pour la compétition.",
-               sait: "Sa forme a évolué, mais une version d'Unsu était déjà enseignée par Aragaki au XIXe siècle." },
-    sources: [["Seisho Aragaki (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Arakaki_Seish%C5%8D"],["Histoire de Sochin (en anglais)","https://www.historyoffighting.com/the-blog/the-history-of-sochin"]]
+    legende: { titre: "On pourrait croire",
+               dit: "Ces trois katas auraient été créés par le Shotokan.",
+               sait: "Non. Des versions plus anciennes étaient déjà enseignées par Aragaki." },
+    sources: [["Seisho Aragaki (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Arakaki_Seish%C5%8D"],["Histoire de Sochin (en anglais)","https://www.historyoffighting.com/the-blog/the-history-of-sochin"],["Sochin, Kanzenki (en anglais)","https://garenewing.co.uk/kanzenki/kata_19Sochin.php"]]
   },
   {
     id: "gojushiho", partie: "katas", publier_le: "2027-07-08T18:00:00+02:00", epoque: "Les katas",
     titre: "Gojushiho, deux noms échangés",
     schema: {"type":"chemin","etapes":[{"t":"Useishi","s":"« Cinquante-quatre », lignée de Matsumura"},{"t":"Itosu","s":"Il en transmet sa version"},{"t":"Dai et Sho","s":"Deux katas en Shotokan"}]},
     texte: [
-      "Voici le sommet du programme. Gojushiho veut dire « cinquante-quatre pas ». À Okinawa, on dit Useishi. La tradition le fait remonter à Sokon Matsumura, et son style reste très chinois.",
-      "Cinquante-quatre, c'est la moitié de 108, un nombre sacré dans le bouddhisme. Lien réel ou coïncidence ? On ne sait pas.",
+      "Voici un kata avancé. Gojushiho veut dire « cinquante-quatre pas ». À Okinawa, on dit Useishi. La tradition le fait remonter à Sokon Matsumura, et on y voit une forte influence chinoise.",
+      "Cinquante-quatre, c'est la moitié de 108, un nombre important dans les religions venues d'Inde. Nous ne savons pas si ce lien est voulu.",
       "Le Shotokan en pratique deux : Dai et Sho. Mais attention, selon les organisations, les deux noms sont inversés. Avant une compétition ou un stage, mieux vaut vérifier !"
     ],
-    legende: { dit: "Un champion aurait annoncé le mauvais nom en compétition, et la JKA aurait tout inversé pour ne pas lui faire honte.",
+    legende: { titre: "Ce qu'on raconte",
+               dit: "Un champion aurait annoncé le mauvais nom en compétition, et la JKA aurait tout inversé pour ne pas lui faire honte.",
                sait: "L'anecdote circule beaucoup, mais elle est contestée. Kanazawa a expliqué avoir lui-même changé les noms en fondant son organisation." },
     sources: [["Gojushiho (Wikipédia, en anglais)","https://en.wikipedia.org/wiki/Goj%C5%ABshiho"],["Histoire de Gojushiho (en anglais)","https://historyoffighting.com/the-blog/the-history-of-the-gojushiho-kata"]]
   }
