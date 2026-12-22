@@ -5,6 +5,7 @@ Site statique publié sur Cloudflare Pages (domaine senseikaratedo.fr). Chaque p
 - `index.html` : la page du site
 - `mentions-legales.html` : mentions légales et données personnelles
 - `contenu.js` : tout le contenu évolutif (voir ci-dessous)
+- `histoire.html` et `histoire.js` : l'histoire du karaté en trois parties (racines, naissance, katas Shotokan), un épisode par semaine, affiché tout seul à sa date (`publier_le`). Aperçu de tous les épisodes : `histoire.html?apercu=1`
 - `docs/` : documents d'inscription (règlement, licence, santé), à ne pas modifier sans Fred
 - `medias/` : photos et vidéos du club (enfants de dos ou avec accord des parents, jamais de nom)
 - `partage.png` : image d'aperçu quand le lien est partagé (1200×630)

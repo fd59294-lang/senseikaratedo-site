@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Histoire du karaté, un épisode par semaine · Sensei Karaté Do</title>
+<meta name="description" content="L'histoire du karaté racontée simplement : l'Antiquité, Shaolin, Okinawa, les écoles et l'origine des 26 katas Shotokan. Un nouvel épisode chaque jeudi.">
+<link rel="canonical" href="https://senseikaratedo.fr/histoire.html">
+<meta property="og:url" content="https://senseikaratedo.fr/histoire.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="L'histoire du karaté, un épisode par semaine">
+<meta property="og:description" content="De l'Antiquité aux 26 katas Shotokan. Ce qu'on raconte et ce qu'on sait.">
+<meta property="og:image" content="https://senseikaratedo.fr/partage.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--sumi:#000;--hi:#E8392E;--hi-ink:#B4231A;--wash:#F0F0EE;--grey:#55534F;--line:#D8D6D2;
+    --display:"Shippori Mincho B1","Hiragino Mincho ProN",Georgia,serif;--body:"Zen Kaku Gothic New","Segoe UI",system-ui,sans-serif}
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:#fff;color:var(--sumi);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--hi);outline-offset:3px;border-radius:2px}
+  .wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+  h1,h2{font-family:var(--display);font-weight:800;line-height:1.12;margin:0;text-wrap:balance}
+  h1{font-size:clamp(2.3rem,6vw,4rem);letter-spacing:-.02em}
+  h2{font-size:clamp(1.7rem,4vw,2.4rem)}
+  p{margin:0 0 1em;max-width:62ch}
+
+  header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:68px}
+  .brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:var(--display);font-weight:800;font-size:1.1rem}
+  .btn{display:inline-block;background:var(--sumi);color:#fff;text-decoration:none;font-weight:700;padding:.55rem 1.1rem;border-radius:999px;font-size:.95rem;white-space:nowrap}
+  .btn:hover{background:var(--hi-ink)}
+
+  .tete{position:relative;overflow:hidden;padding:clamp(3rem,8vw,5.5rem) 0}
+  .tete::before{content:"";position:absolute;right:-12vw;top:50%;width:min(52vw,440px);aspect-ratio:1;border-radius:50%;background:var(--hi);transform:translateY(-50%)}
+  .tete .wrap{position:relative}
+  .tete p{font-size:1.2rem;margin:1.2rem 0 0;max-width:36ch}
+  @media (max-width:760px){.tete{padding-bottom:9.5rem}.tete::before{top:auto;bottom:-38vw;right:-18vw;width:74vw;transform:none}}
+
+  /* Sommaire */
+  .som{background:var(--sumi);color:#fff;padding:2.2rem 0}
+  .som h2{font-size:1.35rem;margin-bottom:1rem}
+  .som ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 2rem}
+  .som h3{font-family:var(--display);font-weight:600;font-size:1.1rem;margin:1.6rem 0 .6rem;color:#ffb3ad}
+  .som li{border-top:1px solid #444}
+  .som a[aria-current]{text-decoration:underline;text-decoration-color:var(--hi);text-decoration-thickness:3px;text-underline-offset:.3em}
+  .som a,.som .avenir{display:block;padding:.7rem 0;text-decoration:none;line-height:1.35}
+  .som a{font-weight:700}
+  .som a:hover{color:#ffb3ad}
+  .som small{display:block;font-weight:400;font-size:.88rem;color:#c9c9c9}
+  .som .avenir{color:#c9c9c9}
+
+  .ep{padding:clamp(3rem,7vw,5rem) 0;border-top:1px solid var(--line)}
+  .pas{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:2.5rem}
+  .pas a{font-weight:700;border:1.5px solid var(--sumi);border-radius:999px;padding:.6rem 1.2rem;text-decoration:none}
+  .pas a:hover{background:var(--sumi);color:#fff}
+  .pas .suiv{margin-left:auto}
+  .ep .quand{color:var(--hi-ink);font-weight:700;margin:0 0 .3rem}
+  .ep .corps{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:2.5rem;margin-top:2rem;align-items:start}
+  .ep .corps p:last-child{margin-bottom:0}
+  @media (max-width:760px){.ep .corps{grid-template-columns:minmax(0,1fr);gap:1.6rem}}
+  .vrai{background:#fff;border:1.5px solid var(--sumi);border-radius:12px;padding:1.2rem 1.3rem;margin:0}
+  .vrai dt{font-family:var(--display);font-weight:800;font-size:1.1rem}
+  .vrai dd{margin:.2rem 0 1rem}
+  .vrai dd:last-child{margin-bottom:0}
+  .vrai dt.sait{color:var(--hi-ink)}
+  .src{font-size:.88rem;color:var(--grey);margin:1.8rem 0 0;max-width:none}
+  .src a{margin-right:1rem;overflow-wrap:anywhere}
+
+  /* Schémas */
+  .sch{margin:1.8rem 0 0}
+  .sch figcaption{font-size:.95rem;color:var(--grey);margin-top:.5rem}
+  .bloc{background:var(--sumi);color:#fff;border-radius:12px;padding:1rem 1.1rem;line-height:1.35}
+  .bloc b{display:block;font-family:var(--display);font-weight:800;font-size:1.3rem;line-height:1.2;margin-bottom:.25rem}
+  .bloc.fin{background:var(--hi-ink)}
+  .chemin{display:flex;list-style:none;margin:0;padding:0;gap:2.4rem}
+  .chemin li{flex:1;min-width:0;position:relative}
+  .fleche{position:relative}
+  .chemin li+li::before{content:"";position:absolute;left:-1.85rem;top:50%;width:1rem;height:1rem;border:solid var(--hi);border-width:3px 3px 0 0;transform:translateY(-50%) rotate(45deg)}
+  .source{display:grid;grid-template-columns:minmax(0,1fr) 2.4rem minmax(0,1fr);align-items:center}
+  .source .de{display:grid;gap:.8rem}
+  .source .f{width:1rem;height:1rem;border:solid var(--hi);border-width:3px 3px 0 0;transform:rotate(45deg);justify-self:center}
+  .branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;list-style:none;margin:0;padding:0}
+  .branches li{background:#fff;border:1px solid var(--line);border-top:5px solid var(--hi);border-radius:4px 4px 12px 12px;padding:1rem 1.1rem;line-height:1.45}
+  .branches b{display:block;font-family:var(--display);font-weight:800;font-size:1.45rem;line-height:1.2}
+  .branches span{display:block;color:var(--hi-ink);font-weight:700;margin-bottom:.4rem}
+  .paires{width:100%;border-collapse:collapse;line-height:1.35}
+  .paires th{text-align:left;font-size:.92rem;color:var(--grey);font-weight:500;padding:.4rem .6rem .4rem 0}
+  .paires td{border-top:1px solid var(--line);padding:.65rem .6rem .65rem 0;vertical-align:top}
+  .paires td:nth-child(2){font-weight:700;color:var(--hi-ink)}
+  .kanji{display:grid;grid-template-columns:minmax(0,1fr) 2.4rem minmax(0,1fr);align-items:center;text-align:center}
+  .kanji .bloc b{font-size:clamp(2.8rem,12vw,6rem);line-height:1.15}
+  .kanji .f{width:1rem;height:1rem;border:solid var(--hi);border-width:3px 3px 0 0;transform:rotate(45deg);justify-self:center}
+  .carte{display:block;width:100%;max-width:760px;height:auto;border-radius:12px}
+  @media (max-width:760px){
+    .chemin{flex-direction:column;gap:2rem}
+    .chemin li+li::before{left:50%;top:-1.65rem;transform:translateX(-50%) rotate(135deg)}
+    .source{grid-template-columns:minmax(0,1fr);gap:.6rem}
+    .source .f{transform:rotate(135deg);margin:.1rem 0 .7rem}
+    .paires{font-size:.96rem}
+  }
+
+  .suite{background:var(--hi-ink);color:#fff;padding:2.5rem 0}
+  .suite h2{font-size:1.7rem}
+  .suite p{margin:.5rem 0 1.2rem}
+  .suite .btn:hover{background:#fff;color:#000}
+  footer{padding:2.2rem 0;color:var(--grey);font-size:.95rem}
+  footer a{font-weight:700;color:var(--sumi);margin-right:1.2rem}
+</style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="4476f514-bd09-43b4-8268-792abcccdfe6"></script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="logo.png" alt="" width="44" height="44">Sensei Karaté Do</a>
+    <a class="btn" href="./#essai">Essai gratuit</a>
+  </div>
+</header>
+
+<main>
+  <div class="tete"><div class="wrap">
+    <h1>L'histoire du karaté</h1>
+    <p>Des lutteurs de l'Antiquité aux 26 katas Shotokan. Un nouvel épisode chaque jeudi.</p>
+  </div></div>
+
+  <nav class="som" aria-labelledby="t-som"><div class="wrap">
+    <h2 id="t-som">Les épisodes</h2>
+    <div id="som"></div>
+  </div></nav>
+
+  <div id="eps"></div>
+  <noscript><div class="wrap"><p>Activez JavaScript pour lire les épisodes.</p></div></noscript>
+
+  <section class="suite" aria-labelledby="t-suite"><div class="wrap">
+    <h2 id="t-suite">Le karaté, ça se vit aussi</h2>
+    <p>Enfants dès 7 ans, ados et adultes. Le premier cours est gratuit.</p>
+    <a class="btn" href="./#essai">Réserver un cours d'essai</a>
+  </div></section>
+</main>
+
+<footer><div class="wrap"><a href="./">Accueil</a><a href="./#apprendre">Apprendre</a><a href="boutique.html">Boutique</a><a href="mentions-legales.html">Mentions légales</a></div></footer>
+
+<script src="histoire.js"></script>
+<script>
+(function(){
+  const esc = t => String(t ?? '').replace(/[&<>"]/g, x => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x])).replace(/« /g, '«\u00a0').replace(/ ([»:?!;])/g, '\u00a0$1');
+  const jour = d => new Date(d).toLocaleDateString('fr-FR', {day:'numeric', month:'long', year:'numeric', timeZone:'Europe/Paris'});
+  const tout = new URLSearchParams(location.search).has('apercu');
+  const eps = (window.HISTOIRE || []).slice().sort((a, b) => Date.parse(a.publier_le) - Date.parse(b.publier_le));
+  /* Le premier épisode est toujours visible : la page n'est jamais vide */
+  const visible = (e, i) => tout || i === 0 || Date.parse(e.publier_le) <= Date.now();
+  const bloc = (x, c = '') => `<div class="bloc ${c}"><b>${esc(x.t)}</b>${esc(x.s)}</div>`;
+
+  const CARTE = `<svg class="carte" viewBox="0 0 760 440" role="img" aria-label="Carte simplifiée : Okinawa se trouve en mer, entre le Fujian en Chine et l'île japonaise de Kyushu">
+    <rect width="760" height="440" fill="#dfe5e8"/>
+    <path d="M0 0H250Q275 60 252 110Q292 165 262 215Q240 262 205 300Q165 350 105 378Q60 402 0 415Z" fill="#fff"/>
+    <path d="M572 62Q610 30 640 58Q668 92 642 138Q622 182 596 168Q566 128 572 62Z" fill="#fff"/>
+    <path d="M655 45Q700 8 760 0V62Q705 78 668 74Z" fill="#fff"/>
+    <path d="M262 330Q282 318 284 346Q280 392 262 412Q244 380 262 330Z" fill="#fff"/>
+    <path d="M232 258Q330 205 432 262" fill="none" stroke="#B4231A" stroke-width="4" stroke-dasharray="10 7"/>
+    <path d="M478 254Q540 230 588 172" fill="none" stroke="#000" stroke-width="4" stroke-dasharray="10 7"/>
+    <circle cx="224" cy="262" r="9" fill="#B4231A"/><circle cx="600" cy="160" r="9"/>
+    <circle cx="456" cy="272" r="22" fill="#E8392E"/>
+    <g font-family="Georgia,serif" font-weight="700"><text x="40" y="150" font-size="34">Chine</text><text x="456" y="334" font-size="36" text-anchor="middle">Okinawa</text><text x="704" y="140" font-size="32" text-anchor="middle">Japon</text></g>
+    <g font-family="system-ui,sans-serif" font-size="22"><text x="40" y="270">Fuzhou (Fujian)</text><text x="456" y="364" text-anchor="middle">royaume des Ryukyu</text><text x="704" y="170" text-anchor="middle">Kyushu</text></g>
+  </svg>`;
+
+  function schema(s){
+    if (!s) return '';
+    let h = '';
+    if (s.type === 'carte') h = CARTE;
+    if (s.type === 'chemin') h = `<ol class="chemin">${s.etapes.map((x, i) => `<li>${bloc(x, i === s.etapes.length - 1 ? 'fin' : '')}</li>`).join('')}</ol>`;
+    if (s.type === 'source') h = `<div class="source"><div class="de">${s.de.map(x => bloc(x)).join('')}</div><span class="f" aria-hidden="true"></span>${bloc(s.vers, 'fin')}</div>`;
+    if (s.type === 'branches') h = `<ul class="branches">${s.items.map(x => `<li><b>${esc(x.t)}</b><span>${esc(x.s)}</span>${esc(x.d)}</li>`).join('')}</ul>`;
+    if (s.type === 'paires') h = `<table class="paires"><thead><tr>${s.tete.map(t => `<th scope="col">${esc(t)}</th>`).join('')}</tr></thead><tbody>${s.items.map(l => `<tr>${l.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    if (s.type === 'kanji') { const k = (x, c = '') => `<div class="bloc ${c}"><b lang="ja">${esc(x.k)}</b>${esc(x.l)}<br>${esc(x.s)}</div>`; h = `<div class="kanji">${k(s.avant)}<span class="f" aria-hidden="true"></span>${k(s.apres, 'fin')}</div>`; }
+    return `<figure class="sch">${h}${s.legende ? `<figcaption>${esc(s.legende)}</figcaption>` : ''}</figure>`;
+  }
+
+  /* Sommaire par partie : les épisodes parus, puis seulement le prochain */
+  const prochain = eps.findIndex((e, i) => !visible(e, i));
+  const ligne = (e, i) => visible(e, i)
+    ? `<li><a href="#${esc(e.id)}">${i + 1}. ${esc(e.titre)}<small>${esc(e.epoque)}</small></a></li>`
+    : i === prochain ? `<li><span class="avenir">${i + 1}. ${esc(e.titre)}<small>Prochain épisode, le ${jour(e.publier_le)}</small></span></li>` : '';
+  document.getElementById('som').innerHTML = Object.entries(window.PARTIES || {}).map(([p, nom]) => {
+    const l = eps.map((e, i) => e.partie === p ? ligne(e, i) : '').join('');
+    return `<h3>${esc(nom)}</h3>${l ? `<ol>${l}</ol>` : `<p class="avenir">À partir du ${jour(eps.find(e => e.partie === p).publier_le)}</p>`}`;
+  }).join('');
+
+  document.getElementById('eps').innerHTML = eps.map((e, i) => !visible(e, i) ? '' :
+    `<article class="ep" id="${esc(e.id)}" hidden aria-labelledby="t-${esc(e.id)}"><div class="wrap">
+      <p class="quand">Épisode ${i + 1} · ${esc(e.epoque)}</p>
+      <h2 id="t-${esc(e.id)}">${esc(e.titre)}</h2>
+      ${schema(e.schema)}
+      <div class="corps"><div>${e.texte.map(p => `<p>${esc(p)}</p>`).join('')}</div>
+      ${e.legende ? `<dl class="vrai"><dt>Ce qu'on raconte</dt><dd>${esc(e.legende.dit)}</dd><dt class="sait">Ce qu'on sait</dt><dd>${esc(e.legende.sait)}</dd></dl>` : ''}</div>
+      ${e.sources ? `<p class="src">Pour aller plus loin : ${e.sources.map(s => `<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(' ')}</p>` : ''}
+      <nav class="pas" aria-label="Autres épisodes">${i > 0 ? `<a href="#${esc(eps[i - 1].id)}">Épisode précédent</a>` : ''}${eps[i + 1] && visible(eps[i + 1], i + 1) ? `<a class="suiv" href="#${esc(eps[i + 1].id)}">Épisode suivant</a>` : ''}</nav>
+    </div></article>`).join('');
+
+  /* Un épisode à la fois : celui du lien, sinon le dernier paru */
+  const parus = eps.filter(visible);
+  function montrer(){
+    const id = decodeURIComponent(location.hash.slice(1));
+    const e = parus.find(x => x.id === id) || parus[parus.length - 1];
+    document.querySelectorAll('.ep').forEach(a => { a.hidden = a.id !== e.id; });
+    document.querySelectorAll('.som a').forEach(a => { if (a.hash === '#' + e.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    if (id === e.id) document.getElementById(id).scrollIntoView();
+  }
+  addEventListener('hashchange', montrer);
+  montrer();
+})();
+</script>
+</body>
+</html>
