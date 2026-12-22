@@ -571,7 +571,7 @@
     const mois = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
     const jours = ['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
     const sansEmoji = t => t.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, '').replace(/\s+/g, ' ').trim();
-    const casse = t => (t.charAt(0) + t.slice(1).toLowerCase()).replace(/sensei karaté do/gi, 'Sensei Karaté Do').replace(/\b(haussy|julie|shotokan)\b/g, m => m[0].toUpperCase() + m.slice(1));
+    const casse = t => (t.charAt(0) + t.slice(1).toLowerCase()).replace(/sensei karaté do/gi, 'Sensei Karaté Do').replace(/\b(haussy|julie|shotokan|shaolin|okinawa|itosu|funakoshi|tokyo|chine|france|jeux|heian|channan|tekki|bassai|kanku|empi|hangetsu|jion|jitte|jiin|gankaku|chinte|meikyo|wankan|nijushiho|sochin|unsu|aragaki|gojushiho|taikyoku)\b/g, m => m[0].toUpperCase() + m.slice(1));
     fetch('posts/index.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : []).then(posts => {
       if (!Array.isArray(posts)) return;
       const now = Date.now();
