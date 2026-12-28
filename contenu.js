@@ -176,6 +176,7 @@ window.CONTENU = {
     { jp: "Kime",        dire: "ki-mé",        sens: "La décision : toute la force au point d'impact." },
     { jp: "Dojo kun",    dire: "do-djo kounne", sens: "Les cinq maximes du dojo, récitées en fin de cours : chercher la perfection du caractère, être sincère, persévérer dans l'effort, respecter les autres, maîtriser son impulsivité." },
     { jp: "Niju kun",    dire: "ni-djou kounne", sens: "Les vingt préceptes laissés par Maître Gichin Funakoshi, fondateur du Shotokan. Le premier : le karaté commence et finit par le salut." },
+    { jp: "Embusen",     dire: "èm-bou-sène",  sens: "Le tracé du kata au sol, la ligne que suivent ses déplacements. Celui des Taikyoku forme un H ; on finit le plus souvent à son point de départ." },
     { jp: "Zanshin",     dire: "zan-chine",    sens: "Rester vigilant après la technique." },
     { jp: "Kihon",       dire: "ki-onne",      sens: "Les techniques de base." },
     { jp: "Kata",        dire: "ka-ta",        sens: "Enchaînement codifié contre des adversaires imaginaires." },
@@ -212,6 +213,7 @@ window.CONTENU = {
   katas: [
     { nom: "Taikyoku Shodan", sens: "Grand ultime, 1er niveau", mouv: 20, note: "Le premier kata : un seul blocage, une seule attaque, une seule position. Sa simplicité oblige à soigner l'essentiel : posture, hanches, regard." },
     { nom: "Taikyoku Nidan", sens: "Grand ultime, 2e niveau", mouv: 20, note: "Même tracé que Taikyoku Shodan, mais les attaques montent au visage. On y travaille la précision sans perdre la posture." },
+    { nom: "Taikyoku Sandan", sens: "Grand ultime, 3e niveau", mouv: 20, note: "Le blocage uchi-uke apparaît, en kokutsu-dachi. On apprend à changer de position entre défense et attaque, sans perdre l'équilibre." },
     { nom: "Heian Shodan", sens: "Esprit paisible, 1er niveau", mouv: 21, note: "Le premier kata : gedan-barai, oi-zuki, age-uke, shuto-uke." },
     { nom: "Heian Nidan",  sens: "Esprit paisible, 2e niveau", mouv: 26, note: "Apparition de mae-geri et yoko-geri." },
     { nom: "Heian Sandan", sens: "Esprit paisible, 3e niveau", mouv: 20, note: "Travail en kiba-dachi et blocages combinés." },
